@@ -1,0 +1,224 @@
+{
+  "about": {
+    "history_title_en": "Pioneering Multimedia Education in Bangladesh",
+    "history_title_bn": "বাংলাদেশে মাল্টিমিডিয়া শিক্ষার পথিকৃৎ",
+    "history_en": "Offered under the Faculty of Science and Information Technology (FSIT) at Daffodil International University (DIU), the B.Sc. in Multimedia and Creative Technology (MCT) is Bangladesh's pioneering full-fledged undergraduate degree bridging fine arts, 3D engineering, visual communication, film, and interactive software development. Across 4 years (12 semesters) and 147 credits, students train in seven specialized studio labs guided by academic researchers and industry pioneers.",
+    "history_bn": "ড্যাফোডিল ইন্টারন্যাশনাল ইউনিভার্সিটির (ডিআইইউ) ফ্যাকাল্টি অব সায়েন্স অ্যান্ড ইনফরমেশন টেকনোলজি (FSIT)-এর অধীনে বি.এসসি. ইন মাল্টিমিডিয়া অ্যান্ড ক্রিয়েটিভ টেকনোলজি (এমসিটি) বাংলাদেশে চারুকলা, থ্রিডি ইঞ্জিনিয়ারিং, ভিজ্যুয়াল কমিউনিকেশন, ফিল্ম এবং ইন্টারেক্টিভ সফটওয়্যার ডেভেলপমেন্টের সমন্বয়ে গঠিত প্রথম পূর্ণাঙ্গ স্নাতক ডিগ্রি। ৪ বছর (১২ সেমিস্টার) ও ১৪৭ ক্রেডিটের এই প্রোগ্রামে সাতটি বিশেষায়িত স্টুডিও ল্যাবে একাডেমিক ও ইন্ডাস্ট্রি বিশেষজ্ঞদের তত্ত্বাবধানে শিক্ষার্থীরা প্রশিক্ষিত হয়।",
+    "vision_en": "To develop globally competitive creative technologists, animators, game developers, and visual storytellers who blend artistic mastery with modern digital engineering.",
+    "vision_bn": "শিল্পকলার দক্ষতা ও আধুনিক ডিজিটাল ইঞ্জিনিয়ারিংয়ের সমন্বয়ে বিশ্বমানের ক্রিয়েটিভ টেকনোলজিস্ট, অ্যানিমেটর, গেম ডেভেলপার ও ভিজ্যুয়াল স্টোরিটেলার গড়ে তোলা।",
+    "mission_en": "Deliver studio-intensive, industry-aligned education across 3D Animation & VFX, Visual Arts & Communication, Game Design & AR/VR, and Film & Media, backed by capstone research, real production pipelines, and creative entrepreneurship.",
+    "mission_bn": "থ্রিডি অ্যানিমেশন ও ভিএফএক্স, ভিজ্যুয়াল আর্টস ও কমিউনিকেশন, গেম ডিজাইন ও এআর/ভিআর এবং ফিল্ম ও মিডিয়া—এই চারটি ক্ষেত্রে ক্যাপস্টোন গবেষণা ও ইন্ডাস্ট্রি পাইপলাইনভিত্তিক হাতে-কলমে শিক্ষা প্রদান করা।"
+  },
+  "hero_slides": [
+    {
+      "tab_en": "Program",
+      "tab_bn": "প্রোগ্রাম",
+      "badge_en": "Daffodil International University",
+      "badge_bn": "ড্যাফোডিল ইন্টারন্যাশনাল ইউনিভার্সিটি",
+      "title_en": "B.Sc. in Multimedia & Creative Technology",
+      "title_bn": "বি.এসসি. ইন মাল্টিমিডিয়া অ্যান্ড ক্রিয়েটিভ টেকনোলজি (এমসিটি)",
+      "subtitle_en": "Where art meets technology — 147 credits across animation, VFX, games, film, and visual communication in 7 dedicated studio labs.",
+      "subtitle_bn": "যেখানে শিল্প ও প্রযুক্তি মিলে যায় — ৭টি বিশেষ স্টুডিও ল্যাবে অ্যানিমেশন, ভিএফএক্স, গেম, ফিল্ম ও ভিজ্যুয়াল কমিউনিকেশন নিয়ে ১৪৭ ক্রেডিটের প্রোগ্রাম।",
+      "image": "assets/images/hero-campus.png",
+      "cta_label_en": "Explore Curriculum",
+      "cta_label_bn": "কারিকুলাম দেখুন",
+      "cta_href": "academics.html"
+    },
+    {
+      "tab_en": "3D Showcase",
+      "tab_bn": "থ্রিডি শোকেস",
+      "badge_en": "Student Creative Showcase",
+      "badge_bn": "স্টুডেন্ট ক্রিয়েটিভ শোকেস",
+      "title_en": "3D Architecture, Maya & Visual Design",
+      "title_bn": "থ্রিডি আর্কিটেকচার, মায়া ও ভিজ্যুয়াল ডিজাইন",
+      "subtitle_en": "Explore original architectural renders, character topology breakdowns, low-poly worlds, and commercial posters built in MCT studio courses.",
+      "subtitle_bn": "এমসিটি স্টুডিও কোর্সে নির্মিত থ্রিডি আর্কিটেকচারাল রেন্ডার, ক্যারেক্টার মডেলিং, লো-পলি এনভায়রনমেন্ট ও কমার্শিয়াল ডিজাইন দেখুন।",
+      "image": "showcase_images/01_grand_blue_mosque_3dsmax.jpg",
+      "cta_label_en": "View Best Works",
+      "cta_label_bn": "সেরা কাজ দেখুন",
+      "cta_href": "showcase.html"
+    },
+    {
+      "tab_en": "Studio Craft",
+      "tab_bn": "স্টুডিও ক্রাফট",
+      "badge_en": "Game, Cultural & Stage Craft",
+      "badge_bn": "গেম, সংস্কৃতি ও স্টেজ ডিজাইন",
+      "title_en": "From Rural Bengal Worlds to Cultural Stages",
+      "title_bn": "গ্রামীণ বাংলা এনভায়রনমেন্ট থেকে সাংস্কৃতিক স্টেজ",
+      "subtitle_en": "Hands-on production training in Autodesk Maya, 3ds Max, Unity 3D, After Effects, Illustrator, and Photoshop.",
+      "subtitle_bn": "অটোডেস্ক মায়া, থ্রিডিএস ম্যাক্স, ইউনিটি থ্রিডি, আফটার ইফেক্টস, ইলাস্ট্রেটর ও ফটোশপে প্র্যাকটিক্যাল প্রোডাকশন প্রশিক্ষণ।",
+      "image": "showcase_images/03_low_poly_bengali_village_maya.jpg",
+      "cta_label_en": "Meet Faculty & Labs",
+      "cta_label_bn": "শিক্ষকমণ্ডলী ও ল্যাব",
+      "cta_href": "faculty-labs.html"
+    }
+  ],
+  "testimonials": [
+    {
+      "quote_en": "Working on full exterior and interior lighting projects in the 3D Animation Labs helped me turn classroom modeling exercises into portfolio-ready architectural visualizations.",
+      "quote_bn": "থ্রিডি অ্যানিমেশন ল্যাবে এক্সটেরিয়র ও ইন্টেরিয়র লাইটিং প্রজেক্টে কাজ করার অভিজ্ঞতা ক্লাসরুমের মডেলিংকে পোর্টফোলিও-মানের ভিজ্যুয়ালাইজেশনে রূপ দিতে সাহায্য করেছে।",
+      "author_en": "Sahl Ahmed",
+      "author_bn": "সাহল আহমেদ",
+      "role_en": "MCT Student · 3D & Visualization Showcase Contributor",
+      "role_bn": "এমসিটি শিক্ষার্থী · থ্রিডি ও ভিজ্যুয়ালাইজেশন শোকেস অবদানকারী"
+    },
+    {
+      "quote_en": "Learning quad topology, UV unwrapping, and clay-to-final presentation in Maya gave me the exact production discipline studios expect from junior 3D artists.",
+      "quote_bn": "মায়াতে কোয়াড টপোলজি, ইউভি আনর্যাপিং এবং ক্লে থেকে ফাইনাল রেন্ডার প্রেজেন্টেশন শেখা আমাকে প্রফেশনাল থ্রিডি স্টুডিও পাইপলাইনের জন্য প্রস্তুত করেছে।",
+      "author_en": "Final-Year MCT Student",
+      "author_bn": "শেষ বর্ষের এমসিটি শিক্ষার্থী",
+      "role_en": "3D Animation & VFX Track",
+      "role_bn": "থ্রিডি অ্যানিমেশন ও ভিএফএক্স ট্র্যাক"
+    },
+    {
+      "quote_en": "Our typography, editorial grid, and poster design labs bridge classical drawing with Illustrator and Photoshop workflows used by agencies.",
+      "quote_bn": "আমাদের টাইপোগ্রাফি, এডিটোরিয়াল গ্রিড ও পোস্টার ডিজাইন ল্যাব প্রচলিত ড্রয়িংয়ের সাথে আধুনিক ইলাস্ট্রেটর ও ফটোশপ ওয়ার্কফ্লো যুক্ত করে।",
+      "author_en": "MCT Undergraduate",
+      "author_bn": "এমসিটি স্নাতক শিক্ষার্থী",
+      "role_en": "Visual Arts & Communication Track",
+      "role_bn": "ভিজ্যুয়াল আর্টস ও কমিউনিকেশন ট্র্যাক"
+    }
+  ],
+  "articles": [
+    {
+      "id": 1,
+      "category_en": "3D & Architectural Visualization",
+      "category_bn": "থ্রিডি ও আর্কিটেকচারাল ভিজ্যুয়ালাইজেশন",
+      "category_id": "3d-viz",
+      "date": "2026-10-18",
+      "read_time_en": "5 min read",
+      "read_time_bn": "৫ মিনিট পাঠ",
+      "image": "showcase_images/02_modern_living_room_interior_3dsmax.jpg",
+      "title_en": "Mastering Natural & Warm Interior Lighting in Autodesk 3ds Max",
+      "title_bn": "অটোডেস্ক থ্রিডিএস ম্যাক্সে ন্যাচারাল ও ওয়ার্ম ইন্টেরিয়র লাইটিং আয়ত্ত করা",
+      "excerpt_en": "How physical daylight balance, IES wall sconces, and V-Ray shaders elevate student architectural walkthroughs from flat geometry to photorealism.",
+      "excerpt_bn": "ফিজিক্যাল ডেলাইট ব্যালেন্স, আইইএস ওয়াল ল্যাম্প ও ভি-রে শেডার কীভাবে শিক্ষার্থীদের আর্কিটেকচারাল রেন্ডারকে ফটোরিয়ালিস্টিক করে তোলে।",
+      "body_en": [
+        "Photorealistic architectural visualization depends as much on light temperature and shadow falloff as on clean 3D modeling. In MCT450 and MCT433 studio sessions, students begin by separating primary daylight portals from warm artificial accent lights.",
+        "Using physical cameras and calibrated V-Ray / Arnold shaders allows textures like woven sofa fabrics, brushed metal lamps, and reflective stone tiles to respond naturally to bounce light.",
+        "Whether staging a sunlit courtyard mosque or an evening living room study, balancing warm 2700K–3200K interior sources against cool exterior fill gives scenes depth and spatial mood."
+      ],
+      "body_bn": [
+        "ফটোরিয়ালিস্টিক আর্কিটেকচারাল ভিজ্যুয়ালাইজেশন কেবল নিখুঁত থ্রিডি মডেলিংয়ের ওপর নয়, বরং আলোর তাপমাত্রা ও ছায়ার স্বাভাবিক প্রবাহের ওপর নির্ভর করে। MCT450 ও MCT433 ল্যাবে শিক্ষার্থীরা প্রাইমারি ডেলাইটের সাথে ওয়ার্ম ইনডোর লাইটের ভারসাম্য নির্ণয় করে।",
+        "ফিজিক্যাল ক্যামেরা ও সঠিকভাবে ক্যালিব্রেটেড ভি-রে বা আর্নল্ড শেডার ব্যবহার করলে কাপড়, ধাতব ল্যাম্প ও মার্বেল টাইলসের টেক্সচার আলোর প্রতিফলনে বাস্তবসম্মত হয়ে ওঠে।",
+        "দিনের উজ্জ্বল স্থাপত্য দৃশ্য হোক বা সন্ধ্যার ইন্টেরিয়র—ওয়ার্ম লাইট ও কুল অ্যাম্বিয়েন্ট ফিলের সমন্বয় প্রতিটি ফ্রেমে গভীরতা যোগ করে।"
+      ],
+      "related_courses": ["MCT450", "MCT433", "MCT315"]
+    },
+    {
+      "id": 2,
+      "category_en": "Bangla Typography & Editorial Design",
+      "category_bn": "বাংলা টাইপোগ্রাফি ও এডিটোরিয়াল ডিজাইন",
+      "category_id": "design",
+      "date": "2026-09-29",
+      "read_time_en": "4 min read",
+      "read_time_bn": "৪ মিনিট পাঠ",
+      "image": "showcase_images/06_the_daily_news_editorial_illustrator.jpg",
+      "title_en": "Swiss Grid Systems in Newspaper & Bangla Editorial Design",
+      "title_bn": "সংবাদপত্র ও বাংলা এডিটোরিয়াল ডিজাইনে সুইস গ্রিড সিস্টেম",
+      "excerpt_en": "Applying multi-column typographic hierarchy, matra anatomy, and balanced whitespace in print broadsheets and commercial posters.",
+      "excerpt_bn": "প্রিন্ট সংবাদপত্র ও কমার্শিয়াল পোস্টারে মাল্টি-কলাম টাইপোগ্রাফিক হায়ারার্কি, বাংলা মাত্রা ও পরিমিত হোয়াইটস্পেসের ব্যবহার।",
+      "body_en": [
+        "Great editorial design makes dense information effortless to scan. Across MCT112, MCT122, and MCT413, students study how classic broadsheet column grids guide the reader's eye from headline to lead image to body copy.",
+        "When designing Bangla display typefaces and bilingual publications, balancing the horizontal matra line, counter spaces, and conjunct letter proportions is essential for legibility across print and high-DPI screens.",
+        "Combining Adobe Illustrator vector precision with Photoshop photo retouching lets designers transition smoothly between editorial spreads and high-impact commercial campaigns."
+      ],
+      "body_bn": [
+        "চমৎকার এডিটোরিয়াল ডিজাইন জটিল তথ্যকেও পাঠকের কাছে সহজপাঠ্য করে তোলে। MCT112, MCT122 এবং MCT413 কোর্সে শিক্ষার্থীরা মাল্টি-কলাম গ্রিড কীভাবে শিরোনাম থেকে মূল লেখায় চোখকে পরিচালিত করে তা অনুশীলন করে।",
+        "বাংলা ডিসপ্লে টাইপফেস ও দ্বিভাষিক প্রকাশনায় মাত্রার ধারাবাহিকতা, অক্ষরের ভেতরের ফাঁকা স্থান এবং যুক্তাক্ষরের অনুপাত বজায় রাখা অত্যন্ত গুরুত্বপূর্ণ।",
+        "অ্যাডোবি ইলাস্ট্রেটরের ভেক্টর গ্রিড ও ফটোশপের কালার গ্রেডিং একসাথে ব্যবহার করে শিক্ষার্থীরা প্রিন্ট ও ডিজিটাল উভয় মাধ্যমের উপযোগী কাজ তৈরি করে।"
+      ],
+      "related_courses": ["MCT112", "MCT122", "MCT413", "MCT224"]
+    },
+    {
+      "id": 3,
+      "category_en": "Animation, VFX & Game Pipelines",
+      "category_bn": "অ্যানিমেশন, ভিএফএক্স ও গেম পাইপলাইন",
+      "category_id": "pipeline",
+      "date": "2026-09-12",
+      "read_time_en": "6 min read",
+      "read_time_bn": "৬ মিনিট পাঠ",
+      "image": "showcase_images/04_cinderace_3d_character_maya.jpg",
+      "title_en": "From Clay Sculpt to Game-Ready Topology in Autodesk Maya",
+      "title_bn": "অটোডেস্ক মায়াতে ক্লে স্কাল্পট থেকে গেম-রেডি টপোলজি",
+      "excerpt_en": "Why clean quad edge loops, UV texel density, and modular asset planning define modern character and environment production.",
+      "excerpt_bn": "কেন ক্লিন কোয়াড এজ লুপ, ইউভি টেক্সেল ডেনসিটি ও মডুলার অ্যাসেট প্ল্যানিং আধুনিক থ্রিডি ও গেম প্রোডাকশনের মূল ভিত্তি।",
+      "body_en": [
+        "A character or environment model only looks production-ready when its wireframe supports clean deformation and efficient rendering. In MCT221 and MCT336, students present clay, wireframe, and textured passes side by side.",
+        "Clean quad edge flow around joints ensures Maya HumanIK rigs and blendshapes deform smoothly during walk cycles, while hard-surface spacecraft and low-poly rural environments rely on crisp bevels and modular trim sheets.",
+        "Once exported into Unity 3D or After Effects compositing pipelines, disciplined topology saves hours during rigging, lighting, and real-time optimization."
+      ],
+      "body_bn": [
+        "একটি ক্যারেক্টার বা এনভায়রনমেন্ট মডেল তখনই প্রোডাকশন-রেডি হয় যখন তার ওয়্যারফ্রেম অ্যানিমেশন ডিফর্মেশন ও রেন্ডারিংয়ের জন্য উপযোগী থাকে। MCT221 ও MCT336-এ শিক্ষার্থীরা ক্লে, ওয়্যারফ্রেম ও টেক্সচার্ড পাস একসাথে উপস্থাপন করে।",
+        "জয়েন্টের চারপাশে পরিচ্ছন্ন কোয়াড এজ ফ্লো মায়া হিউম্যানআইকে রিগিং ও ওয়াক সাইকেলে মসৃণ নড়াচড়া নিশ্চিত করে, আর হার্ড-সারফেস ও লো-পলি মডেলে মডুলার অ্যাসেট ব্যবহার গেমের পারফরম্যান্স বাড়ায়।",
+        "পরবর্তীতে ইউনিটি থ্রিডি বা আফটার ইফেক্টস পাইপলাইনে এই সুশৃঙ্খল টপোলজি রিগিং, লাইটিং ও রিয়েল-টাইম অপটিমাইজেশনে সময় সাশ্রয় করে।"
+      ],
+      "related_courses": ["MCT221", "MCT336", "MCT335", "MCT421"]
+    },
+    {
+      "id": 4,
+      "category_en": "Animation, VFX & Game Pipelines",
+      "category_bn": "অ্যানিমেশন, ভিএফএক্স ও গেম পাইপলাইন",
+      "category_id": "pipeline",
+      "date": "2026-08-24",
+      "read_time_en": "5 min read",
+      "read_time_bn": "৫ মিনিট পাঠ",
+      "image": "showcase_images/08_pohela_boishakh_stage_design_3dsmax.jpg",
+      "title_en": "Designing Cultural Stages & Interactive AR Experiences",
+      "title_bn": "সাংস্কৃতিক স্টেজ ডিজাইন ও ইন্টারেক্টিভ এআর অভিজ্ঞতা নির্মাণ",
+      "excerpt_en": "Blending Bengali heritage motifs like alpana and Mangal Shobhajatra with 3D truss lighting and mobile augmented reality.",
+      "excerpt_bn": "বাঙালি ঐতিহ্যের আলপনা ও মঙ্গল শোভাযাত্রার মোটিফের সাথে থ্রিডি স্টেজ লাইটিং এবং মোবাইল এআর প্রযুক্তির সমন্বয়।",
+      "body_en": [
+        "Creative technology shines brightest when it tells local stories with global production craft. Student stage visualizations for Pohela Boishakh combine traditional terracotta drums, alpana floor patterns, and concert truss illumination.",
+        "Extending those 3D heritage assets into Unity and Vuforia/ARCore (MCT424) turns static cultural motifs into interactive spatial experiences accessible on any mobile device."
+      ],
+      "body_bn": [
+        "ক্রিয়েটিভ টেকনোলজির প্রকৃত শক্তি প্রকাশ পায় যখন আন্তর্জাতিক মানের প্রযুক্তিতে দেশীয় সংস্কৃতি ও গল্প তুলে ধরা হয়। পহেলা বৈশাখের থ্রিডি স্টেজ ভিজ্যুয়ালাইজেশনে আলপনা, ঢোল ও কনসার্ট ট্রাস লাইটিংয়ের অনন্য সমন্বয় দেখা যায়।",
+        "ইউনিটি ও ভুফোরিয়া/এআরকোরের (MCT424) মাধ্যমে এই থ্রিডি ঐতিহ্যবাহী অ্যাসেটগুলোকে মোবাইল ডিভাইসে ইন্টারেক্টিভ অগমেন্টেড রিয়েলিটি অভিজ্ঞতায় রূপান্তর করা সম্ভব।"
+      ],
+      "related_courses": ["MCT315", "MCT424", "MCT450"]
+    }
+  ],
+  "contact": {
+    "department_office": [
+      {
+        "name": "Mr. Md. Salah Uddin",
+        "designation_en": "Assistant Professor and Head",
+        "designation_bn": "সহকারী অধ্যাপক ও বিভাগীয় প্রধান",
+        "emails": ["headmct@daffodilvarsity.edu.bd", "salah.mct@diu.edu.bd"],
+        "phone": "+880 1847334769",
+        "ext": "40100"
+      },
+      {
+        "name": "Md. Manzurul Hoque",
+        "designation_en": "Assistant Coordination Officer",
+        "designation_bn": "সহকারী কো-অর্ডিনেশন অফিসার",
+        "emails": ["mctoffice@daffodilvarsity.edu.bd"],
+        "phone": "+880 1847334970",
+        "ext": "40111"
+      }
+    ],
+    "dean_office": [
+      {
+        "name": "Professor Dr. Md. Fokhray Hossain",
+        "designation_en": "Dean & Professor (FSIT)",
+        "designation_bn": "ডিন ও অধ্যাপক (এফএসআইটি)",
+        "emails": ["deanfsit@daffodilvarsity.edu.bd"],
+        "phone": "+880 1713493250",
+        "ext": "65108"
+      },
+      {
+        "name": "Mr. Md. Sujan Mia",
+        "designation_en": "Coordination Officer (FSIT)",
+        "designation_bn": "কো-অর্ডিনেশন অফিসার (এফএসআইটি)",
+        "emails": ["deanoffice-fsit@daffodilvarsity.edu.bd"],
+        "phone": "+880 1847334798",
+        "ext": "65134"
+      }
+    ],
+    "address_en": "Department of Multimedia & Creative Technology, Knowledge Tower, Daffodil Smart City (DSC), Birulia, Savar, Dhaka-1216, Bangladesh",
+    "address_bn": "মাল্টিমিডিয়া অ্যান্ড ক্রিয়েটিভ টেকনোলজি বিভাগ, নলেজ টাওয়ার, ড্যাফোডিল স্মার্ট সিটি (ডিএসসি), বিরুলিয়া, সাভার, ঢাকা-১২১৬, বাংলাদেশ",
+    "map_embed_url": "https://maps.google.com/maps?q=Daffodil+International+University,+Daffodil+Smart+City,+Birulia,+Savar,+Dhaka&t=&z=15&ie=UTF8&iwloc=&output=embed",
+    "map_link_url": "https://maps.google.com/?q=Daffodil+International+University,+Daffodil+Smart+City,+Birulia,+Savar,+Dhaka"
+  }
+}

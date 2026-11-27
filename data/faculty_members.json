@@ -1,0 +1,142 @@
+{
+  "note": "Updated for the 15 faculty members whose photos you downloaded and renamed. Match the image_file names with your 15 files in faculty_images/.",
+  "all_listed_facilitators": [
+    {
+      "id": 1,
+      "name": "Professor Dr. Md. Kabirul Islam",
+      "type": "Academic",
+      "designation": "Professor & Dean",
+      "bio": "",
+      "image_file": "faculty_images/01_prof_dr_md_kabirul_islam.jpg"
+    },
+    {
+      "id": 2,
+      "name": "Arif Ahmed",
+      "type": "Industrial",
+      "designation": "Professor of Practice",
+      "bio": "Pioneer of Bangladesh Animation Industry",
+      "image_file": "faculty_images/02_arif_ahmed.jpg"
+    },
+    {
+      "id": 3,
+      "name": "Ahsan Habib",
+      "type": "Industrial",
+      "designation": "Adjunct Faculty at MCT",
+      "bio": "Renowned Cartoonist, Writer and Editor of Unmad",
+      "image_file": "faculty_images/03_ahsan_habib.jpg"
+    },
+    {
+      "id": 4,
+      "name": "Professor Dr. Shaikh Muhammad Allayear",
+      "type": "Academic",
+      "designation": "Professor & Proctor",
+      "bio": "",
+      "image_file": "faculty_images/04_prof_dr_shaikh_muhammad_allayear.jpg"
+    },
+    {
+      "id": 5,
+      "name": "Md. Salah Uddin",
+      "type": "Academic",
+      "designation": "Assistant Professor and Head",
+      "bio": "",
+      "email": "salah.mct@diu.edu.bd",
+      "image_file": "faculty_images/05_md_salah_uddin.jpg"
+    },
+    {
+      "id": 6,
+      "name": "Mizanur Rahman",
+      "type": "Academic",
+      "designation": "Assistant Professor",
+      "bio": "",
+      "image_file": "faculty_images/06_mizanur_rahman.jpg"
+    },
+    {
+      "id": 7,
+      "name": "Dr. Md. Samaun Hasan",
+      "type": "Academic",
+      "designation": "Assistant Professor",
+      "bio": "",
+      "image_file": "faculty_images/07_dr_md_samaun_hasan.jpg"
+    },
+    {
+      "id": 8,
+      "name": "Apurba Ghosh",
+      "type": "Academic",
+      "designation": "Assistant Professor",
+      "bio": "",
+      "image_file": "faculty_images/08_apurba_ghosh.jpg"
+    },
+    {
+      "id": 9,
+      "name": "Kazi Jahid Hasan",
+      "type": "Academic",
+      "designation": "Assistant Professor",
+      "bio": "",
+      "image_file": "faculty_images/09_kazi_jahid_hasan.jpg"
+    },
+    {
+      "id": 10,
+      "name": "S. M. Monowar Kayser",
+      "type": "Academic",
+      "designation": "Lecturer",
+      "bio": "",
+      "image_file": "faculty_images/10_sm_monowar_kayser.jpg"
+    },
+    {
+      "id": 11,
+      "name": "Md. Shafikul Islam",
+      "type": "Academic",
+      "designation": "Lecturer",
+      "bio": "",
+      "image_file": "faculty_images/11_md_shafikul_islam.jpg"
+    },
+    {
+      "id": 12,
+      "name": "Abu Shahed Shah Md. Nazmul Arefin",
+      "type": "Academic",
+      "designation": "Lecturer",
+      "bio": "",
+      "image_file": "faculty_images/12_abu_shahed_shah_md_nazmul_arefin.jpg"
+    },
+    {
+      "id": 13,
+      "name": "Md. Golam Faruque",
+      "type": "Industrial",
+      "designation": "Industry Expert",
+      "bio": "",
+      "image_file": "faculty_images/13_md_golam_faruque.jpg"
+    },
+    {
+      "id": 14,
+      "name": "Kazi Asif Mustafa",
+      "type": "Industrial",
+      "designation": "Industry Expert at MCT",
+      "bio": "CEO, Magic Lamp",
+      "image_file": "faculty_images/14_kazi_asif_mustafa.jpg"
+    },
+    {
+      "id": 15,
+      "name": "S. M. Ismatul Bonin",
+      "type": "Industrial",
+      "designation": "Industry Expert",
+      "bio": "",
+      "image_file": "faculty_images/15_sm_ismatul_bonin.jpg"
+    },
+    {
+      "id": 16,
+      "name": "Professor Md. Israfil",
+      "type": "Academic",
+      "designation": "Part Time Professor at MCT",
+      "bio": "Distinguished theatre director, educator, and Professor at the University of Dhaka",
+      "image_file": "faculty_images/16_prof_md_israfil.jpg"
+    },
+    {
+      "id": 17,
+      "name": "Maksudul Bari",
+      "type": "Industrial",
+      "designation": "Adjunct Faculty at MCT",
+      "bio": "Cinematographer Maksudul Bari is a well-known figure in the Bangladeshi film industry, recognized for his extensive work in cinematography",
+      "image_file": "faculty_images/17_maksudul_bari.jpg"
+    }
+  ]
+}

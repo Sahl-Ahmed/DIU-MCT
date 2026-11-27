@@ -1,0 +1,142 @@
+{
+  "section_title_en": "Best Works & Student Creative Showcase",
+  "section_title_bn": "সেরা কাজ ও স্টুডেন্ট ক্রিয়েটিভ শোকেস",
+  "subtitle_en": "Original 3D architectural visualizations, character & hard-surface models, editorial layouts, and commercial designs created by MCT students.",
+  "subtitle_bn": "এমসিটি শিক্ষার্থীদের তৈরি মৌলিক থ্রিডি আর্কিটেকচারাল ভিজ্যুয়ালাইজেশন, ক্যারেক্টার ও হার্ড-সারফেস মডেল, এডিটোরিয়াল লেআউট এবং কমার্শিয়াল ডিজাইন।",
+  "categories": [
+    {
+      "id": "all",
+      "label_en": "All Works (8)",
+      "label_bn": "সব কাজ (৮)"
+    },
+    {
+      "id": "3ds-max",
+      "label_en": "3ds Max (3)",
+      "label_bn": "থ্রিডিএস ম্যাক্স (৩)"
+    },
+    {
+      "id": "maya",
+      "label_en": "Autodesk Maya (3)",
+      "label_bn": "অটোডেস্ক মায়া (৩)"
+    },
+    {
+      "id": "graphic-design",
+      "label_en": "Illustrator & Photoshop (2)",
+      "label_bn": "ইলাস্ট্রেটর ও ফটোশপ (২)"
+    }
+  ],
+  "projects": [
+    {
+      "id": 1,
+      "image": "showcase_images/01_grand_blue_mosque_3dsmax.jpg",
+      "category": "3ds-max",
+      "software": "Autodesk 3ds Max",
+      "course_code": "MCT450 / MCT433",
+      "title_en": "Grand Blue Mosque — Exterior Architectural Visualization",
+      "title_bn": "গ্র্যান্ড ব্লু মস্ক — এক্সটেরিয়র আর্কিটেকচারাল ভিজ্যুয়ালাইজেশন",
+      "caption_en": "Daylight exterior render featuring multi-dome Islamic architecture, minarets, reflection pool, and mountain backdrop.",
+      "caption_bn": "মাল্টি-ডোম ইসলামিক স্থাপত্য, মিনার, রিফ্লেকশন পুল এবং পাহাড়ি ব্যাকড্রপসহ ডেলাইট এক্সটেরিয়র রেন্ডার।",
+      "description_en": "Modeled and rendered in Autodesk 3ds Max with physical daylight setup, custom blue-and-white tile shaders, courtyard water fountain simulation, and atmospheric sky composition.",
+      "description_bn": "অটোডেস্ক থ্রিডিএস ম্যাক্সে ফিজিক্যাল ডেলাইট সেটআপ, কাস্টম নীল-সাদা টাইল শেডার এবং ফোয়ারাসহ সম্পূর্ণ আর্কিটেকচারাল এক্সটেরিয়র প্রজেক্ট।",
+      "student_credit": "Sahl Ahmed (MCT, DIU)"
+    },
+    {
+      "id": 2,
+      "image": "showcase_images/02_modern_living_room_interior_3dsmax.jpg",
+      "category": "3ds-max",
+      "software": "Autodesk 3ds Max",
+      "course_code": "MCT450 / MCT433",
+      "title_en": "Warm Evening Living Room — Interior Lighting Study",
+      "title_bn": "ওয়ার্ম ইভিনিং লিভিং রুম — ইন্টেরিয়র লাইটিং স্টাডি",
+      "caption_en": "Photorealistic evening interior render showcasing artificial warm lighting, wall sconces, and cozy furniture modeling.",
+      "caption_bn": "কৃত্রিম ওয়ার্ম লাইটিং, ওয়াল স্কন্স এবং আসবাবপত্রের ফটোরিয়ালিস্টিক ইভিনিং ইন্টেরিয়র রেন্ডার।",
+      "description_en": "Created in Autodesk 3ds Max focusing on indoor light balance, warm IES wall lamps, table lamp falloff, fabric sofa shaders, and bookshelf/study corner detailing.",
+      "description_bn": "অটোডেস্ক থ্রিডিএস ম্যাক্সে ইনডোর লাইট ব্যালেন্স, ওয়ার্ম ওয়াল ল্যাম্প, ফ্যাব্রিক সোফা শেডার এবং স্টাডি কর্নার ডিটেইলিংসহ তৈরি।",
+      "student_credit": "Sahl Ahmed (MCT, DIU)"
+    },
+    {
+      "id": 3,
+      "image": "showcase_images/03_low_poly_bengali_village_maya.jpg",
+      "category": "maya",
+      "software": "Autodesk Maya",
+      "course_code": "MCT221 / MCT315",
+      "title_en": "Stylized Low-Poly Rural Bengal Environment",
+      "title_bn": "স্টাইলাইজড লো-পলি গ্রামীণ বাংলা এনভায়রনমেন্ট",
+      "caption_en": "Isometric low-poly 3D village scene featuring traditional thatched huts, bamboo fences, palm trees, haystacks, and a riverside boat.",
+      "caption_bn": "ঐতিহ্যবাহী কুটির, বাঁশের বেড়া, তালগাছ, খড়ের গাদা এবং নদীর নৌকাসহ আইসোমেট্রিক লো-পলি থ্রিডি গ্রাম।",
+      "description_en": "Built in Autodesk Maya as a game-ready stylized environment showcasing modular rural architecture, foliage assets, terrain sculpting, and soft global illumination.",
+      "description_bn": "অটোডেস্ক মায়াতে গেম-রেডি স্টাইলাইজড এনভায়রনমেন্ট হিসেবে তৈরি, যেখানে গ্রামীণ স্থাপত্য, গাছপালা ও টেরেইন মডেলিং করা হয়েছে।",
+      "student_credit": "Sahl Ahmed (MCT, DIU)"
+    },
+    {
+      "id": 4,
+      "image": "showcase_images/04_cinderace_3d_character_maya.jpg",
+      "category": "maya",
+      "software": "Autodesk Maya",
+      "course_code": "MCT221 / MCT336",
+      "title_en": "3D Character Modeling Pipeline — Clay, Wireframe & Textured",
+      "title_bn": "থ্রিডি ক্যারেক্টার মডেলিং পাইপলাইন — ক্লে, ওয়্যারফ্রেম ও টেক্সচার্ড",
+      "caption_en": "Full character production breakdown of Cinderace showing clean quad topology, clay sculpt render, and final shaded look.",
+      "caption_bn": "ক্লিন কোয়াড টপোলজি, ক্লে স্কাল্পট রেন্ডার এবং ফাইনাল শেডেড লুকসহ সিন্ডারেস ক্যারেক্টারের সম্পূর্ণ প্রোডাকশন ব্রেকডাউন।",
+      "description_en": "Modeled, UV-unwrapped, and textured in Autodesk Maya demonstrating animation-ready edge flow, A-pose proportions, and side-by-side clay/wireframe/final presentation.",
+      "description_bn": "অটোডেস্ক মায়াতে মডেলিং, ইউভি আনর্যাপিং এবং টেক্সচারিং করে অ্যানিমেশন-রেডি এজ ফ্লো ও ক্লে-ওয়্যারফ্রেম প্রেজেন্টেশন তৈরি করা হয়েছে।",
+      "student_credit": "Sahl Ahmed (MCT, DIU)"
+    },
+    {
+      "id": 5,
+      "image": "showcase_images/05_scifi_battleship_3d_maya.jpg",
+      "category": "maya",
+      "software": "Autodesk Maya",
+      "course_code": "MCT222 / MCT336",
+      "title_en": "Deep-Space Sci-Fi Cruiser — Hard-Surface 3D Model",
+      "title_bn": "ডিপ-স্পেস সায়েন্স-ফিকশন ক্রুজার — হার্ড-সারফেস থ্রিডি মডেল",
+      "caption_en": "Futuristic sci-fi spaceship modeled with intricate hull plating, glowing cyan thruster cores, and studio rim lighting.",
+      "caption_bn": "জটিল হাল প্লেটিং, উজ্জ্বল সায়ান থ্রাস্টার কোর এবং স্টুডিও রিম লাইটিংসহ ফিউচারিস্টিক স্পেসশিপ মডেল।",
+      "description_en": "Hard-surface sci-fi spacecraft designed and modeled in Autodesk Maya with baked material textures, emissive thruster shaders, and dramatic dark-studio Arnold lighting.",
+      "description_bn": "অটোডেস্ক মায়াতে হার্ড-সারফেস টেকনিক, বেকড ম্যাটেরিয়াল টেক্সচার এবং এমিসিভ থ্রাস্টার শেডার ব্যবহার করে তৈরি স্পেসশিপ।",
+      "student_credit": "Sahl Ahmed (MCT, DIU)"
+    },
+    {
+      "id": 6,
+      "image": "showcase_images/06_the_daily_news_editorial_illustrator.jpg",
+      "category": "graphic-design",
+      "software": "Adobe Illustrator",
+      "course_code": "MCT122 / MCT133",
+      "title_en": "The Daily News — Broadsheet Newspaper Editorial Layout",
+      "title_bn": "দ্য ডেইলি নিউজ — ব্রডশিট নিউজপেপার এডিটোরিয়াল লেআউট",
+      "caption_en": "Multi-column print newspaper front-page design featuring typographic hierarchy, masthead, grid alignment, and commercial ad integration.",
+      "caption_bn": "টাইপোগ্রাফিক হায়ারার্কি, মাস্টহেড, গ্রিড অ্যালাইনমেন্ট এবং বিজ্ঞাপন লেআউটসহ মাল্টি-কলাম প্রিন্ট সংবাদপত্রের প্রথম পাতা।",
+      "description_en": "Designed in Adobe Illustrator applying Swiss grid systems, editorial typography rules, multi-column text flow, photo captions, and print-ready visual hierarchy.",
+      "description_bn": "অ্যাডোবি ইলাস্ট্রেটরে গ্রিড সিস্টেম, এডিটোরিয়াল টাইপোগ্রাফি এবং প্রিন্ট-রেডি ভিজ্যুয়াল হায়ারার্কি অনুসরণ করে ডিজাইন করা সংবাদপত্র লেআউট।",
+      "student_credit": "Sahl Ahmed (MCT, DIU)"
+    },
+    {
+      "id": 7,
+      "image": "showcase_images/07_furniflow_sofa_promo_photoshop.jpg",
+      "category": "graphic-design",
+      "software": "Adobe Photoshop",
+      "course_code": "MCT112 / MCT224",
+      "title_en": "Furniflow Home Furniture — Commercial Social Media Poster",
+      "title_bn": "ফার্নিফ্লো হোম ফার্নিচার — কমার্শিয়াল সোশ্যাল মিডিয়া পোস্টার",
+      "caption_en": "Promotional product advertisement combining split-tone background geometry, bold display typography, and realistic furniture retouching.",
+      "caption_bn": "স্প্লিট-টোন ব্যাকগ্রাউন্ড জিওমেট্রি, বোল্ড ডিসপ্লে টাইপোগ্রাফি এবং প্রোডাক্ট রিটাচিংসহ প্রোমোশনাল বিজ্ঞাপন পোস্টার।",
+      "description_en": "Created in Adobe Photoshop using layer masking, color grading, shadow grounding, and clean commercial typography for a modern furniture brand campaign.",
+      "description_bn": "অ্যাডোবি ফটোশপে লেয়ার মাস্কিং, কালার গ্রেডিং এবং কমার্শিয়াল টাইপোগ্রাফি ব্যবহার করে তৈরি ফার্নিচার ব্র্যান্ড ক্যাম্পেইন পোস্টার।",
+      "student_credit": "Sahl Ahmed (MCT, DIU)"
+    },
+    {
+      "id": 8,
+      "image": "showcase_images/08_pohela_boishakh_stage_design_3dsmax.jpg",
+      "category": "3ds-max",
+      "software": "Autodesk 3ds Max",
+      "course_code": "MCT315 / MCT450",
+      "title_en": "Pohela Boishakh 1433 — Cultural Festival 3D Stage Design",
+      "title_bn": "পহেলা বৈশাখ ১৪৩৩ — সাংস্কৃতিক উৎসবের থ্রিডি স্টেজ ডিজাইন",
+      "caption_en": "3D event stage visualization celebrating Bengali New Year with Mangal Shobhajatra motifs, alpana floor art, and truss lighting.",
+      "caption_bn": "মঙ্গল শোভাযাত্রার মোটিফ, আলপনা এবং ট্রাস লাইটিংসহ বাংলা নববর্ষ উদযাপনের থ্রিডি ইভেন্ট স্টেজ ভিজ্যুয়ালাইজেশন।",
+      "description_en": "Modeled and lit in Autodesk 3ds Max featuring traditional Bengali tiger and owl motifs, terracotta drums, floor alpana shaders, and concert-grade stage trusses.",
+      "description_bn": "অটোডেস্ক থ্রিডিএস ম্যাক্সে ঐতিহ্যবাহী বাঘ ও পেঁচার মোটিফ, ঢোল, মেঝের আলপনা এবং স্টেজ ট্রাস লাইটিংসহ তৈরি ইভেন্ট স্টেজ।",
+      "student_credit": "Sahl Ahmed (MCT, DIU)"
+    }
+  ]
+}

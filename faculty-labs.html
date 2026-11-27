@@ -1,0 +1,58 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Faculty &amp; Labs · MCT · DIU</title>
+  <link rel="icon" type="image/png" href="logo/favicon.png">
+  <link rel="apple-touch-icon" href="logo/favicon.png">
+  <meta name="description" content="Meet the academic and industry facilitators of DIU MCT and explore the seven studio labs.">
+  <script>(function(){try{var t=localStorage.getItem('mct-theme');if(!t)t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.dataset.theme=t;var l=localStorage.getItem('mct-lang');if(l==='bn')document.documentElement.lang='bn';}catch(e){}})();</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Bangla:wght@400;500;600;700&family=Raleway:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="faculty-labs">
+  <a class="skip-link" href="#main" data-i18n="controls.skip">Skip to main content</a>
+  <header class="site-header"></header>
+  <noscript><p class="noscript">This site needs JavaScript enabled to load faculty data.</p></noscript>
+
+  <main id="main" tabindex="-1">
+    <section class="hero hero--page" aria-labelledby="page-title">
+      <div class="container">
+        <span class="eyebrow">Academic · Industrial</span>
+        <h1 id="page-title" data-page-title data-i18n="faculty.title">Faculty &amp; Studio Labs</h1>
+        <p class="lead" data-i18n="faculty.lead"></p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="dir-title">
+      <div class="container">
+        <div class="section-head"><h2 id="dir-title" data-i18n="faculty.directory"></h2></div>
+        <div class="toolbar toolbar--row">
+          <div class="search-field">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+            <label for="fac-search" class="visually-hidden" data-i18n="common.search"></label>
+            <input id="fac-search" class="input" type="search" autocomplete="off" data-i18n-placeholder="faculty.search_placeholder">
+          </div>
+          <div class="chip-group" id="fac-chips" role="group" aria-label="Academic / Industrial"></div>
+        </div>
+        <p class="result-count" id="fac-count" role="status" aria-live="polite"></p>
+        <ul class="faculty-grid" id="faculty-grid" style="list-style:none;padding:0;margin:0"></ul>
+      </div>
+    </section>
+
+    <section class="section section--muted" aria-labelledby="labs-title">
+      <div class="container">
+        <div class="section-head"><h2 id="labs-title" data-i18n="faculty.labs"></h2></div>
+        <ul class="grid grid-3" id="labs" style="list-style:none;padding:0;margin:0"></ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"></footer>
+  <script src="assets/js/data.js" defer></script>
+  <script src="assets/js/app.js" defer></script>
+</body>
+</html>

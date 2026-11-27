@@ -1,0 +1,37 @@
+[
+  {
+    "name_en": "3D Animation Lab 1",
+    "name_bn": "থ্রিডি অ্যানিমেশন ল্যাব ১",
+    "location": "Room 1018, Knowledge Tower"
+  },
+  {
+    "name_en": "Visual Arts and Communication Lab",
+    "name_bn": "ভিজ্যুয়াল আর্টস অ্যান্ড কমিউনিকেশন ল্যাব",
+    "location": "Room 1019, Knowledge Tower"
+  },
+  {
+    "name_en": "Game and AR/VR Development Lab",
+    "name_bn": "গেম অ্যান্ড এআর/ভিআর ডেভেলপমেন্ট ল্যাব",
+    "location": "Room 1015, Knowledge Tower"
+  },
+  {
+    "name_en": "3D Animation Lab 2",
+    "name_bn": "থ্রিডি অ্যানিমেশন ল্যাব ২",
+    "location": "Room 1018, Knowledge Tower (AB-04)"
+  },
+  {
+    "name_en": "Professional Development Lab",
+    "name_bn": "প্রফেশনাল ডেভেলপমেন্ট ল্যাব",
+    "location": "Room 1020, Knowledge Tower (AB-04)"
+  },
+  {
+    "name_en": "Innovation Lab",
+    "name_bn": "ইনোভেশন ল্যাব",
+    "location": "Innovation Lab, Bonomaya"
+  },
+  {
+    "name_en": "Film Studio / Media Lab",
+    "name_bn": "ফিল্ম স্টুডিও / মিডিয়া ল্যাব",
+    "location": "Gym Building, Daffodil International University, DSC"
+  }
+]

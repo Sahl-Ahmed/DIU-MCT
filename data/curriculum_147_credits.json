@@ -1,0 +1,972 @@
+{
+  "program": "B.Sc. in Multimedia and Creative Technology (MCT)",
+  "total_credits": 147,
+  "duration": "4 Years (12 Semesters)",
+  "approved_by": {
+    "name": "Md Salah Uddin",
+    "designation": "Assistant Professor and Head of the Department",
+    "department": "Department of Multimedia and Creative Technology",
+    "university": "Daffodil International University",
+    "campus": "Daffodil Smart City (DSC), Birulia, Savar, Dhaka-1216",
+    "email": [
+      "headmct@daffodilvarsity.edu.bd",
+      "salah.mct@diu.edu.bd"
+    ],
+    "phone": [
+      "+880 1847334769",
+      "+880 1515653128"
+    ]
+  },
+  "major_specializations": [
+    {
+      "id": 1,
+      "name_en": "3D Animation & VFX Engineering",
+      "name_bn": "থ্রিডি অ্যানিমেশন ও ভিএফএক্স ইঞ্জিনিয়ারিং",
+      "topics": [
+        "3D Modeling",
+        "Environment Design",
+        "Architectural Visualization",
+        "Character Animation",
+        "Stop Motion Animation",
+        "Simulation & Modeling",
+        "Visual Effects",
+        "Digital Matte Painting"
+      ]
+    },
+    {
+      "id": 2,
+      "name_en": "Visual Arts & Communication",
+      "name_bn": "ভিজ্যুয়াল আর্টস অ্যান্ড কমিউনিকেশন",
+      "topics": [
+        "Drawing & Sketching",
+        "Painting",
+        "Graphic Design",
+        "Typography",
+        "Graphic Novel",
+        "2D Animation",
+        "Motion Graphics"
+      ]
+    },
+    {
+      "id": 3,
+      "name_en": "Game Design & Development",
+      "name_bn": "গেম ডিজাইন ও ডেভেলপমেন্ট",
+      "topics": [
+        "Game Design",
+        "Game Analysis",
+        "Game Development",
+        "Virtual Reality",
+        "Web-Based"
+      ]
+    },
+    {
+      "id": 4,
+      "name_en": "Film & Media",
+      "name_bn": "ফিল্ম ও মিডিয়া",
+      "topics": [
+        "Direction",
+        "Filmmaking",
+        "Script Writing",
+        "Cinematography",
+        "Pre-Production",
+        "Post-Production"
+      ]
+    }
+  ],
+  "credit_distribution": [
+    {
+      "group": "Group 1",
+      "name_en": "Language and General Education",
+      "name_bn": "ভাষা ও সাধারণ শিক্ষা",
+      "credits": 15,
+      "percentage": "10.25%"
+    },
+    {
+      "group": "Group 2",
+      "name_en": "Basic Science",
+      "name_bn": "মৌলিক বিজ্ঞান",
+      "credits": 3,
+      "percentage": "2.04%"
+    },
+    {
+      "group": "Group 3",
+      "name_en": "Mathematics",
+      "name_bn": "গণিত",
+      "credits": 6,
+      "percentage": "4.08%"
+    },
+    {
+      "group": "Group 4",
+      "name_en": "Core Courses",
+      "name_bn": "কোর কোর্সসমূহ",
+      "credits": 115,
+      "percentage": "78.23%"
+    },
+    {
+      "group": "Group 5",
+      "name_en": "Elective Courses",
+      "name_bn": "ইলেকটিভ কোর্সসমূহ",
+      "credits": 8,
+      "percentage": "5.44%"
+    }
+  ],
+  "courses": [
+    {
+      "code": "ENG113",
+      "title_en": "Basic Functional English and English Spoken",
+      "title_bn": "বেসিক ফাংশনাল ইংলিশ অ্যান্ড ইংলিশ স্পোকেন",
+      "credits": 3,
+      "type": "Theory",
+      "group": "Language and General Education",
+      "prerequisite": "None",
+      "tools": [
+        "IELTS Listening/Speaking",
+        "Digital Platforms"
+      ],
+      "summary": "Develops listening, speaking, grammatical accuracy, and oral communication skills for academic and real-life contexts."
+    },
+    {
+      "code": "ENG123",
+      "title_en": "Writing and Comprehension",
+      "title_bn": "রাইটিং অ্যান্ড কম্প্রিহেনশন",
+      "credits": 3,
+      "type": "Theory/Lab",
+      "group": "Language and General Education",
+      "prerequisite": "ENG113",
+      "tools": [
+        "Academic Writing",
+        "CV & Video Resume"
+      ],
+      "summary": "Strengthens reading comprehension strategies, structured essay/email writing, CV/cover letter preparation, and video resumes."
+    },
+    {
+      "code": "GED201",
+      "title_en": "Bangladesh Studies",
+      "title_bn": "বাংলাদেশ স্টাডিজ",
+      "credits": 3,
+      "type": "Theory",
+      "group": "Language and General Education",
+      "prerequisite": "None",
+      "tools": [
+        "Historical & Socio-Economic Analysis"
+      ],
+      "summary": "Covers the history, Liberation War of 1971, constitution, governance, economy, culture, and ICT development of Bangladesh."
+    },
+    {
+      "code": "MCT224",
+      "title_en": "Brand Design and Packaging",
+      "title_bn": "ব্র্যান্ড ডিজাইন ও প্যাকেজিং",
+      "credits": 3,
+      "type": "Theory",
+      "group": "Language and General Education",
+      "prerequisite": "MCT121",
+      "tools": [
+        "Brand Strategy",
+        "Logo & Packaging Mockups"
+      ],
+      "summary": "Explores brand philosophy, positioning, logo design, Bangla/English typographic identity systems, and 3D FMCG packaging design."
+    },
+    {
+      "code": "MIS575",
+      "title_en": "Project Management",
+      "title_bn": "প্রজেক্ট ম্যানেজমেন্ট",
+      "credits": 3,
+      "type": "Theory",
+      "group": "Language and General Education",
+      "prerequisite": "None",
+      "tools": [
+        "WBS",
+        "Gantt Charts",
+        "PERT/CPM",
+        "APA Style"
+      ],
+      "summary": "Equips students with project lifecycle planning, budgeting, risk mitigation, proposal writing, and final-year report documentation."
+    },
+    {
+      "code": "MCT321",
+      "title_en": "Physics Based Animation",
+      "title_bn": "ফিজিক্স বেসড অ্যানিমেশন",
+      "credits": 3,
+      "type": "Theory",
+      "group": "Basic Science",
+      "prerequisite": "MCT221",
+      "tools": [
+        "Autodesk 3ds Max",
+        "Physics & Dynamics Engines"
+      ],
+      "summary": "Applies Newtonian mechanics, gravity, momentum, forces, and rigid-body dynamics to realistic 3D animation."
+    },
+    {
+      "code": "CIS112",
+      "title_en": "Mathematics-I: Fundamentals of Mathematics",
+      "title_bn": "ম্যাথমেটিক্স-১: ফান্ডামেন্টালস অব ম্যাথমেটিক্স",
+      "credits": 3,
+      "type": "Theory",
+      "group": "Mathematics",
+      "prerequisite": "None",
+      "tools": [
+        "Calculus",
+        "Optimization"
+      ],
+      "summary": "Covers functions, limits, continuity, differentiation, maxima/minima, and integration for analytical problem-solving."
+    },
+    {
+      "code": "MCT223",
+      "title_en": "Mathematics-II: Coordinate Geometry",
+      "title_bn": "ম্যাথমেটিক্স-২: কোঅর্ডিনেট জিওমেট্রি",
+      "credits": 3,
+      "type": "Theory",
+      "group": "Mathematics",
+      "prerequisite": "CIS112",
+      "tools": [
+        "Matrices",
+        "Vector Spaces",
+        "Linear Transformations"
+      ],
+      "summary": "Introduces linear algebra, matrices, vector spaces, eigenvalues, complex variables, and multiple integration."
+    },
+    {
+      "code": "MCT111",
+      "title_en": "Fundamentals of Graphic Design",
+      "title_bn": "ফান্ডামেন্টালস অব গ্রাফিক ডিজাইন",
+      "credits": 3,
+      "type": "Theory",
+      "group": "Core Courses",
+      "prerequisite": "None",
+      "tools": [
+        "Adobe Photoshop",
+        "Raster & Vector Tools"
+      ],
+      "summary": "Introduces visual communication history, design elements/principles, selection, retouching, custom brushes, and vector paths."
+    },
+    {
+      "code": "MCT112",
+      "title_en": "Fundamental of Graphic Design Lab",
+      "title_bn": "ফান্ডামেন্টাল অব গ্রাফিক ডিজাইন ল্যাব",
+      "credits": 1,
+      "type": "Lab",
+      "group": "Core Courses",
+      "prerequisite": "None",
+      "tools": [
+        "Adobe Photoshop"
+      ],
+      "summary": "Hands-on practice in Photoshop layers, masks, photo compositing, color adjustment, and print/web export workflows."
+    },
+    {
+      "code": "MCT113",
+      "title_en": "Drawing and Sketching",
+      "title_bn": "ড্রয়িং অ্যান্ড স্কেচিং",
+      "credits": 3,
+      "type": "Theory",
+      "group": "Core Courses",
+      "prerequisite": "None",
+      "tools": [
+        "Pencil",
+        "Charcoal",
+        "Sketchbook"
+      ],
+      "summary": "Builds observational drawing skills through contour lines, proportion, tonal values, light/shade, and still-life studies."
+    },
+    {
+      "code": "CSE112",
+      "title_en": "Computer Fundamentals",
+      "title_bn": "কম্পিউটার ফান্ডামেন্টালস",
+      "credits": 3,
+      "type": "Theory",
+      "group": "Core Courses",
+      "prerequisite": "None",
+      "tools": [
+        "Flowcharts",
+        "Google Workspace"
+      ],
+      "summary": "Introduces computing hardware, number systems, logic gates, flowcharts, networking basics, and productivity tools."
+    },
+    {
+      "code": "MCT121",
+      "title_en": "Principles and Elements of Design",
+      "title_bn": "প্রিন্সিপালস অ্যান্ড এলিমেন্টস অব ডিজাইন",
+      "credits": 3,
+      "type": "Theory",
+      "group": "Core Courses",
+      "prerequisite": "MCT111",
+      "tools": [
+        "Color Psychology",
+        "Visual Hierarchy"
+      ],
+      "summary": "Examines design thinking, visual hierarchy, color psychology, and systematic layout construction."
+    },
+    {
+      "code": "MCT122",
+      "title_en": "Principles and Elements of Design Lab",
+      "title_bn": "প্রিন্সিপালস অ্যান্ড এলিমেন্টস অব ডিজাইন ল্যাব",
+      "credits": 1,
+      "type": "Lab",
+      "group": "Core Courses",
+      "prerequisite": "MCT112",
+      "tools": [
+        "Adobe Illustrator"
+      ],
+      "summary": "Practical vector design lab in Adobe Illustrator covering brochures, desktop publishing, and layout compositions."
+    },
+    {
+      "code": "MCT123",
+      "title_en": "Composition Study",
+      "title_bn": "কম্পোজিশন স্টাডি",
+      "credits": 3,
+      "type": "Theory",
+      "group": "Core Courses",
+      "prerequisite": "MCT113",
+      "tools": [
+        "Mixed Media",
+        "Watercolor",
+        "Chiaroscuro"
+      ],
+      "summary": "Focuses on visual balance, depth, chiaroscuro, still-life color compositions, and mixed-media visual storytelling."
+    },
+    {
+      "code": "AOL201",
+      "title_en": "Art of Living",
+      "title_bn": "আর্ট অব লিভিং",
+      "credits": 3,
+      "type": "Theory",
+      "group": "Core Courses",
+      "prerequisite": "None",
+      "tools": [
+        "Mind Mapping",
+        "Emotional Intelligence"
+      ],
+      "summary": "Cultivates growth mindset, ethical values, time management, emotional intelligence, and professional etiquette."
+    },
+    {
+      "code": "MCT137",
+      "title_en": "Perspective Study",
+      "title_bn": "পার্সপেক্টিভ স্টাডি",
+      "credits": 1,
+      "type": "Lab",
+      "group": "Core Courses",
+      "prerequisite": "MCT113",
+      "tools": [
+        "Freehand Perspective",
+        "Pen & Ink"
+      ],
+      "summary": "Covers 1-point, 2-point, and 3-point perspective systems for architectural structures, interiors, and landscapes."
+    },
+    {
+      "code": "MCT211",
+      "title_en": "2D Animation",
+      "title_bn": "টুডি অ্যানিমেশন",
+      "credits": 3,
+      "type": "Theory",
+      "group": "Core Courses",
+      "prerequisite": "MCT113",
+      "tools": [
+        "Adobe Animate",
+        "Vector Assets"
+      ],
+      "summary": "Teaches the 12 principles of animation, storyboarding, timing, frame rates, and frame-by-frame/cut-out animation."
+    },
+    {
+      "code": "MCT136",
+      "title_en": "Computer Networks and Internet",
+      "title_bn": "কম্পিউটার নেটওয়ার্কস অ্যান্ড ইন্টারনেট",
+      "credits": 3,
+      "type": "Theory/Lab",
+      "group": "Core Courses",
+      "prerequisite": "None",
+      "tools": [
+        "OSI/TCP-IP",
+        "DNS/HTTP",
+        "Network Security"
+      ],
+      "summary": "Covers LAN/WAN architectures, OSI & TCP/IP layers, IP addressing, web protocols, cloud services, and cybersecurity."
+    },
+    {
+      "code": "MCT212",
+      "title_en": "2D Animation Lab",
+      "title_bn": "টুডি অ্যানিমেশন ল্যাব",
+      "credits": 1,
+      "type": "Lab",
+      "group": "Core Courses",
+      "prerequisite": "MCT121",
+      "tools": [
+        "Adobe Animate",
+        "Bone Rigging"
+      ],
+      "summary": "Team-based 2D animation production lab covering animatics, character bone rigging, symbols, and sound integration."
+    },
+    {
+      "code": "MCT133",
+      "title_en": "Basic Typography Design",
+      "title_bn": "বেসিক টাইপোগ্রাফি ডিজাইন",
+      "credits": 3,
+      "type": "Theory",
+      "group": "Core Courses",
+      "prerequisite": "MCT121",
+      "tools": [
+        "Bangla Font Anatomy",
+        "Editorial Layout"
+      ],
+      "summary": "Studies type history, Bangla letterform anatomy, hierarchy, newspaper/masthead layout, and font construction."
+    },
+    {
+      "code": "CSE122",
+      "title_en": "Structured Programming",
+      "title_bn": "স্ট্রাকচার্ড প্রোগ্রামিং",
+      "credits": 3,
+      "type": "Theory",
+      "group": "Core Courses",
+      "prerequisite": "CSE112",
+      "tools": [
+        "C Programming"
+      ],
+      "summary": "Introduces C programming constructs, loops, arrays, functions, strings, structures, and pointers."
+    },
+    {
+      "code": "CSE123",
+      "title_en": "Structured Programming Lab",
+      "title_bn": "স্ট্রাকচার্ড প্রোগ্রামিং ল্যাব",
+      "credits": 1,
+      "type": "Lab",
+      "group": "Core Courses",
+      "prerequisite": "CSE112",
+      "tools": [
+        "C Compiler / IDE"
+      ],
+      "summary": "Practical coding lab for writing, debugging, and testing modular C programs."
+    },
+    {
+      "code": "MCT231",
+      "title_en": "Object Oriented Programming",
+      "title_bn": "অবজেক্ট ওরিয়েন্টেড প্রোগ্রামিং",
+      "credits": 3,
+      "type": "Theory",
+      "group": "Core Courses",
+      "prerequisite": "CSE122",
+      "tools": [
+        "C#",
+        "Java/Python"
+      ],
+      "summary": "Covers classes, objects, inheritance, encapsulation, polymorphism, interfaces, and exception handling."
+    },
+    {
+      "code": "MCT232",
+      "title_en": "Object Oriented Programming Lab",
+      "title_bn": "অবজেক্ট ওরিয়েন্টেড প্রোগ্রামিং ল্যাব",
+      "credits": 1,
+      "type": "Lab",
+      "group": "Core Courses",
+      "prerequisite": "CSE123",
+      "tools": [
+        "UML",
+        "C#"
+      ],
+      "summary": "Practical lab on object-oriented analysis, CRC cards, UML diagrams, and software design patterns."
+    },
+    {
+      "code": "MCT213",
+      "title_en": "Motion Graphics",
+      "title_bn": "মোশন গ্রাফিক্স",
+      "credits": 3,
+      "type": "Theory",
+      "group": "Core Courses",
+      "prerequisite": "MCT121",
+      "tools": [
+        "Adobe After Effects",
+        "Adobe Illustrator",
+        "Media Encoder"
+      ],
+      "summary": "Covers keyframe animation, graph editor, kinetic typography, Puppet tool, 3D layers, motion tracking, and compositing."
+    },
+    {
+      "code": "MCT124",
+      "title_en": "Figure Drawing",
+      "title_bn": "ফিগার ড্রয়িং",
+      "credits": 1,
+      "type": "Lab",
+      "group": "Core Courses",
+      "prerequisite": "MCT113",
+      "tools": [
+        "Pencil",
+        "Ink",
+        "Brush"
+      ],
+      "summary": "Focuses on human anatomy, gesture drawing, proportions, facial structure, and live figure sketching."
+    },
+    {
+      "code": "MCT221",
+      "title_en": "3D Design and Modeling",
+      "title_bn": "থ্রিডি ডিজাইন অ্যান্ড মডেলিং",
+      "credits": 3,
+      "type": "Theory",
+      "group": "Core Courses",
+      "prerequisite": "None",
+      "tools": [
+        "Autodesk Maya",
+        "Arnold"
+      ],
+      "summary": "Introduces polygon and NURBS modeling, clean topology, retopology, UV mapping, basic lighting, and rendering in Maya."
+    },
+    {
+      "code": "MCT222",
+      "title_en": "3D Design and Modeling Lab",
+      "title_bn": "থ্রিডি ডিজাইন অ্যান্ড মডেলিং ল্যাব",
+      "credits": 1,
+      "type": "Lab",
+      "group": "Core Courses",
+      "prerequisite": "None",
+      "tools": [
+        "Autodesk Maya",
+        "Adobe Photoshop",
+        "Arnold"
+      ],
+      "summary": "Hands-on 3D prop and scene modeling lab with UV layout, Arnold shaders, lighting, and rendering."
+    },
+    {
+      "code": "MCT135",
+      "title_en": "Film Studies & Appreciation",
+      "title_bn": "ফিল্ম স্টাডিজ অ্যান্ড অ্যাপ্রিসিয়েশন",
+      "credits": 3,
+      "type": "Theory",
+      "group": "Core Courses",
+      "prerequisite": "None",
+      "tools": [
+        "Screenwriting",
+        "Storyboarding",
+        "Animatics"
+      ],
+      "summary": "Covers cinematic grammar, narrative structure, shot division, storyboarding, animatics, editing, and film sound."
+    },
+    {
+      "code": "MCT134",
+      "title_en": "Calligraphy",
+      "title_bn": "ক্যালিগ্রাফি",
+      "credits": 1,
+      "type": "Lab",
+      "group": "Core Courses",
+      "prerequisite": "MCT123",
+      "tools": [
+        "Manual & Digital Calligraphy Tools"
+      ],
+      "summary": "Explores Bengali and English calligraphic letterforms, character skeletons, ink/brush control, and pictorial typography."
+    },
+    {
+      "code": "MCT313",
+      "title_en": "3D Animation 1",
+      "title_bn": "থ্রিডি অ্যানিমেশন ১",
+      "credits": 3,
+      "type": "Theory",
+      "group": "Core Courses",
+      "prerequisite": "MCT321",
+      "tools": [
+        "Autodesk 3ds Max"
+      ],
+      "summary": "Covers 3D keyframe workflows, Curve Editor, animation controllers, path/look-at constraints, and batch rendering."
+    },
+    {
+      "code": "CSE417",
+      "title_en": "Web Engineering",
+      "title_bn": "ওয়েব ইঞ্জিনিয়ারিং",
+      "credits": 3,
+      "type": "Theory",
+      "group": "Core Courses",
+      "prerequisite": "CSE231",
+      "tools": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "PHP/Laravel",
+        "MySQL/MongoDB"
+      ],
+      "summary": "Covers responsive front-end design, DOM/AJAX, server-side scripting, MVC frameworks, databases, and web accessibility."
+    },
+    {
+      "code": "CSE418",
+      "title_en": "Web Engineering Lab",
+      "title_bn": "ওয়েব ইঞ্জিনিয়ারিং ল্যাব",
+      "credits": 1,
+      "type": "Lab",
+      "group": "Core Courses",
+      "prerequisite": "CSE232",
+      "tools": [
+        "HTML/CSS/Flexbox",
+        "JS/jQuery",
+        "PHP/Laravel",
+        "MySQL/MongoDB"
+      ],
+      "summary": "Full-stack web development lab building responsive UIs, form validation, CRUD operations, and authentication."
+    },
+    {
+      "code": "MCT311",
+      "title_en": "Audio and Video Streaming & Editing",
+      "title_bn": "অডিও অ্যান্ড ভিডিও স্ট্রিমিং অ্যান্ড এডিটিং",
+      "credits": 3,
+      "type": "Theory",
+      "group": "Core Courses",
+      "prerequisite": "None",
+      "tools": [
+        "DAWs",
+        "VST Plugins",
+        "Foley & Sound Mixing"
+      ],
+      "summary": "Covers digital audio theory, psychoacoustics, beat-making, Foley recording, multi-track mixing, and mastering."
+    },
+    {
+      "code": "MCT332",
+      "title_en": "Graphic Novel",
+      "title_bn": "গ্রাফিক নভেল",
+      "credits": 3,
+      "type": "Theory",
+      "group": "Core Courses",
+      "prerequisite": "MCT113",
+      "tools": [
+        "Sequential Art",
+        "Comic Panel Layout"
+      ],
+      "summary": "Explores comic strips, manga, hyper-comics, panel composition, camera angles, onomatopoeia, and visual narrative pacing."
+    },
+    {
+      "code": "MCT324",
+      "title_en": "3D Animation 2",
+      "title_bn": "থ্রিডি অ্যানিমেশন ২",
+      "credits": 1,
+      "type": "Lab",
+      "group": "Core Courses",
+      "prerequisite": "MCT313",
+      "tools": [
+        "Autodesk 3ds Max",
+        "Autodesk Maya"
+      ],
+      "summary": "Advanced dynamic simulation lab covering particle systems, space warps, deformers, and collision dynamics."
+    },
+    {
+      "code": "MCT314",
+      "title_en": "Creative Writing",
+      "title_bn": "ক্রিয়েটিভ রাইটিং",
+      "credits": 3,
+      "type": "Theory",
+      "group": "Core Courses",
+      "prerequisite": "None",
+      "tools": [
+        "Storytelling",
+        "Scriptwriting",
+        "Creative Briefs"
+      ],
+      "summary": "Develops original storytelling, character arcs, dialogue, sensory writing, and scripts for film, games, and animation."
+    },
+    {
+      "code": "CIS332",
+      "title_en": "Human Computer Interaction",
+      "title_bn": "হিউম্যান কম্পিউটার ইন্টারঅ্যাকশন",
+      "credits": 3,
+      "type": "Theory",
+      "group": "Core Courses",
+      "prerequisite": "None",
+      "tools": [
+        "Double Diamond",
+        "Wireframing",
+        "UI/UX Prototyping"
+      ],
+      "summary": "Focuses on cognitive psychology, affordances, usability heuristics, empathy mapping, wireframing, and UI/UX prototyping."
+    },
+    {
+      "code": "MCT315",
+      "title_en": "3D Environment Design",
+      "title_bn": "থ্রিডি এনভায়রনমেন্ট ডিজাইন",
+      "credits": 3,
+      "type": "Theory",
+      "group": "Core Courses",
+      "prerequisite": "MCT321",
+      "tools": [
+        "VUE",
+        "Autodesk 3ds Max",
+        "Autodesk Maya"
+      ],
+      "summary": "Covers terrain generation, ecosystems, vegetation, atmospheric lighting, and photorealistic 3D virtual worlds."
+    },
+    {
+      "code": "MCT333",
+      "title_en": "Character Design & Composition (ZBrush)",
+      "title_bn": "ক্যারেক্টার ডিজাইন অ্যান্ড কম্পোজিশন (জেডব্রাশ)",
+      "credits": 3,
+      "type": "Theory",
+      "group": "Core Courses",
+      "prerequisite": "MCT221",
+      "tools": [
+        "Pixologic ZBrush"
+      ],
+      "summary": "Teaches digital sculpting with ZSpheres, Dynamesh, subdivision detailing, polypainting, UVs, and character posing."
+    },
+    {
+      "code": "MCT334",
+      "title_en": "Script Programming",
+      "title_bn": "স্ক্রিপ্ট প্রোগ্রামিং",
+      "credits": 1,
+      "type": "Lab",
+      "group": "Core Courses",
+      "prerequisite": "CSE417",
+      "tools": [
+        "Unity",
+        "C#"
+      ],
+      "summary": "Introduces real-time C# scripting in Unity for player input, vector movement, prefabs, collisions, and mini-game logic."
+    },
+    {
+      "code": "MCT336",
+      "title_en": "Texturing",
+      "title_bn": "টেক্সচারিং",
+      "credits": 1,
+      "type": "Lab",
+      "group": "Core Courses",
+      "prerequisite": "MCT221",
+      "tools": [
+        "Substance Painter",
+        "Autodesk Maya",
+        "Autodesk 3ds Max",
+        "Arnold/V-Ray/Redshift"
+      ],
+      "summary": "Covers UV unwrapping, PBR texturing workflows, normal maps, and material creation for hard-surface and organic assets."
+    },
+    {
+      "code": "MCT233",
+      "title_en": "Video Production",
+      "title_bn": "ভিডিও প্রোডাকশন",
+      "credits": 3,
+      "type": "Theory",
+      "group": "Core Courses",
+      "prerequisite": "MCT135",
+      "tools": [
+        "DSLR/Cinema Cameras",
+        "Non-Linear Video Editors"
+      ],
+      "summary": "Covers pre-production scripting, camera operation, studio/field lighting, non-linear editing, and color grading."
+    },
+    {
+      "code": "MCT331",
+      "title_en": "Visual Effects Production",
+      "title_bn": "ভিজ্যুয়াল ইফেক্টস প্রোডাকশন",
+      "credits": 3,
+      "type": "Theory",
+      "group": "Core Courses",
+      "prerequisite": "MCT233",
+      "tools": [
+        "Adobe After Effects",
+        "Trapcode Particular",
+        "Saber"
+      ],
+      "summary": "Teaches 2D/3D camera tracking, rotoscoping, particle/glow VFX, fractal noise, and live-action footage compositing."
+    },
+    {
+      "code": "MCT431",
+      "title_en": "Multimedia Authoring",
+      "title_bn": "মাল্টিমিডিয়া অথরিং",
+      "credits": 3,
+      "type": "Theory",
+      "group": "Core Courses",
+      "prerequisite": "MCT334",
+      "tools": [
+        "Unity",
+        "C#"
+      ],
+      "summary": "Covers interactive media architecture, first-person controllers, raycasting, animation blending, and 2D/3D game systems."
+    },
+    {
+      "code": "CSE414",
+      "title_en": "Simulation and Modeling",
+      "title_bn": "সিমুলেশন অ্যান্ড মডেলিং",
+      "credits": 3,
+      "type": "Theory",
+      "group": "Core Courses",
+      "prerequisite": "MCT451",
+      "tools": [
+        "RealFlow",
+        "Hybrido",
+        "Alembic"
+      ],
+      "summary": "Covers fluid dynamics, emitters, daemons, viscosity, RealWave, and large-scale Hybrido ocean/water simulations."
+    },
+    {
+      "code": "CSE415",
+      "title_en": "Simulation and Modeling Lab",
+      "title_bn": "সিমুলেশন অ্যান্ড মডেলিং ল্যাব",
+      "credits": 1,
+      "type": "Lab",
+      "group": "Core Courses",
+      "prerequisite": "MCT335",
+      "tools": [
+        "RealFlow",
+        "Alembic"
+      ],
+      "summary": "Hands-on lab simulating large-scale fluids, splashes, foam, rigid-body water impacts, and Alembic export."
+    },
+    {
+      "code": "MCT413",
+      "title_en": "New Typeface Design",
+      "title_bn": "নিউ টাইপফেস ডিজাইন",
+      "credits": 3,
+      "type": "Theory",
+      "group": "Core Courses",
+      "prerequisite": "MCT133",
+      "tools": [
+        "FontLab Studio",
+        "Unicode Font Tools"
+      ],
+      "summary": "Advanced typeface design course focused on developing and publishing complete Unicode-compatible Bangla and English fonts."
+    },
+    {
+      "code": "MCT411",
+      "title_en": "Digital Matte Painting",
+      "title_bn": "ডিজিটাল ম্যাট পেইন্টিং",
+      "credits": 1,
+      "type": "Lab",
+      "group": "Core Courses",
+      "prerequisite": "MCT233",
+      "tools": [
+        "Adobe Photoshop",
+        "Adobe After Effects"
+      ],
+      "summary": "Covers cinematic environment painting, chroma keying, rotoscoping, clean plates, and 2.5D/3D matte compositing."
+    },
+    {
+      "code": "MCT421",
+      "title_en": "Game Analysis and Development",
+      "title_bn": "গেম অ্যানালাইসিস অ্যান্ড ডেভেলপমেন্ট",
+      "credits": 3,
+      "type": "Theory",
+      "group": "Core Courses",
+      "prerequisite": "MCT431",
+      "tools": [
+        "Unity",
+        "Game AI & Monetization Frameworks"
+      ],
+      "summary": "Examines player psychology, game mechanics, AI navigation, level design, game UX, and publishing/monetization models."
+    },
+    {
+      "code": "MCT321_CAD",
+      "title_en": "Computer Aided Design",
+      "title_bn": "কম্পিউটার এইডেড ডিজাইন",
+      "credits": 3,
+      "type": "Theory",
+      "group": "Core Courses",
+      "prerequisite": "None",
+      "tools": [
+        "AutoCAD"
+      ],
+      "summary": "Develops precision 2D technical drafting skills, layers, dimensioning, geometric constraints, and working drawings."
+    },
+    {
+      "code": "MCT422",
+      "title_en": "Game Analysis and Development Lab",
+      "title_bn": "গেম অ্যানালাইসিস অ্যান্ড ডেভেলপমেন্ট ল্যাব",
+      "credits": 1,
+      "type": "Lab",
+      "group": "Core Courses",
+      "prerequisite": "MCT431",
+      "tools": [
+        "Unity",
+        "C#",
+        "HTML5/JavaScript"
+      ],
+      "summary": "Hands-on 2D game programming lab covering vector math, collision detection, game UI, audio, and multi-platform builds."
+    },
+    {
+      "code": "MCT424",
+      "title_en": "Augmented and Virtual Reality (AR/VR) Development",
+      "title_bn": "অগমেন্টেড অ্যান্ড ভার্চুয়াল রিয়েলিটি (AR/VR) ডেভেলপমেন্ট",
+      "credits": 3,
+      "type": "Theory",
+      "group": "Core Courses",
+      "prerequisite": "MCT421, MCT422",
+      "tools": [
+        "Unity 3D",
+        "Vuforia",
+        "ARCore",
+        "ARKit",
+        "EasyAR"
+      ],
+      "summary": "Covers immersive UX, image/cube tracking, mobile AR deployment, and interactive VR environment development."
+    },
+    {
+      "code": "MCT432",
+      "title_en": "Digital Cinematography",
+      "title_bn": "ডিজিটাল সিনেমাটোগ্রাফি",
+      "credits": 3,
+      "type": "Theory",
+      "group": "Core Courses",
+      "prerequisite": "MCT233",
+      "tools": [
+        "Cinema Cameras",
+        "Three-Point Lighting",
+        "After Effects"
+      ],
+      "summary": "Covers digital sensors, exposure latitude, prime/zoom lenses, depth of field, camera rigs, and the 5 C's of cinematography."
+    },
+    {
+      "code": "MCT499",
+      "title_en": "Final Project",
+      "title_bn": "ফাইনাল প্রজেক্ট",
+      "credits": 6,
+      "type": "Project",
+      "group": "Core Courses",
+      "prerequisite": "MIS575",
+      "tools": [
+        "Research & Creative Production Pipeline"
+      ],
+      "summary": "Two-semester capstone project conducted in two phases (Pre-Defense and Final Defense) under faculty supervision."
+    },
+    {
+      "code": "MCT450",
+      "title_en": "Lighting and Rendering",
+      "title_bn": "লাইটিং অ্যান্ড রেন্ডারিং",
+      "credits": 3,
+      "type": "Theory",
+      "group": "Elective Courses",
+      "prerequisite": "MCT321",
+      "tools": [
+        "Autodesk 3ds Max",
+        "V-Ray"
+      ],
+      "summary": "Covers physical lighting, HDRI dome lights, IES lights, V-Ray shaders, and photorealistic architectural walkthroughs."
+    },
+    {
+      "code": "MCT433",
+      "title_en": "Lighting & Rendering Lab",
+      "title_bn": "লাইটিং অ্যান্ড রেন্ডারিং ল্যাব",
+      "credits": 1,
+      "type": "Lab",
+      "group": "Elective Courses",
+      "prerequisite": "MCT321",
+      "tools": [
+        "Autodesk 3ds Max",
+        "V-Ray"
+      ],
+      "summary": "Hands-on lab for exterior daylight/nighttime rendering, V-Ray Physical Camera, and 60-second HD architectural walkthroughs."
+    },
+    {
+      "code": "MCT451",
+      "title_en": "Character Animation",
+      "title_bn": "ক্যারেক্টার অ্যানিমেশন",
+      "credits": 3,
+      "type": "Theory",
+      "group": "Elective Courses",
+      "prerequisite": "MCT313",
+      "tools": [
+        "Autodesk 3ds Max (Character Studio/Biped)",
+        "Autodesk Maya"
+      ],
+      "summary": "Covers biped rigging, skin weighting, walk cycles, FK/IK blending, Motion Mixer, and expressive character performance."
+    },
+    {
+      "code": "MCT335",
+      "title_en": "Character Animation Lab",
+      "title_bn": "ক্যারেক্টার অ্যানিমেশন ল্যাব",
+      "credits": 1,
+      "type": "Lab",
+      "group": "Elective Courses",
+      "prerequisite": "MCT313",
+      "tools": [
+        "Autodesk Maya (HumanIK & Quick Rig)"
+      ],
+      "summary": "Practical rigging and animation lab using Maya HumanIK, skin weight painting, walk cycles, and motion capture retargeting."
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Academics &amp; Curriculum · MCT · DIU</title>
+  <link rel="icon" type="image/png" href="logo/favicon.png">
+  <link rel="apple-touch-icon" href="logo/favicon.png">
+  <meta name="description" content="Interactive, filterable 147-credit course catalog for the B.Sc. in Multimedia and Creative Technology at DIU.">
+  <script>(function(){try{var t=localStorage.getItem('mct-theme');if(!t)t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.dataset.theme=t;var l=localStorage.getItem('mct-lang');if(l==='bn')document.documentElement.lang='bn';}catch(e){}})();</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Bangla:wght@400;500;600;700&family=Raleway:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="academics">
+  <a class="skip-link" href="#main" data-i18n="controls.skip">Skip to main content</a>
+  <header class="site-header"></header>
+  <noscript><p class="noscript">This site needs JavaScript enabled to load its course data.</p></noscript>
+
+  <main id="main" tabindex="-1">
+    <section class="hero hero--page" aria-labelledby="page-title">
+      <div class="container">
+        <span class="eyebrow">147 Credits · 12 Semesters</span>
+        <h1 id="page-title" data-page-title data-i18n="academics.title">Academics &amp; Curriculum</h1>
+        <p class="lead" data-i18n="academics.lead"></p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="dist-title">
+      <div class="container">
+        <h2 id="dist-title" data-i18n="academics.distribution"></h2>
+        <div class="dist-bar" id="dist-bar" aria-hidden="true"></div>
+        <ul class="dist-legend" id="dist-legend"></ul>
+      </div>
+    </section>
+
+    <section class="section section--muted" aria-labelledby="catalog-title">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="catalog-title" data-i18n="academics.catalog"></h2>
+          <div class="chip-group">
+            <button type="button" class="btn btn--ghost btn--sm" id="expand-all" data-i18n="academics.expand_all"></button>
+            <button type="button" class="btn btn--ghost btn--sm" id="collapse-all" data-i18n="academics.collapse_all"></button>
+          </div>
+        </div>
+
+        <div class="toolbar toolbar--row">
+          <div class="search-field">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+            <label for="course-search" class="visually-hidden" data-i18n="common.search"></label>
+            <input id="course-search" class="input" type="search" autocomplete="off" data-i18n-placeholder="academics.search_placeholder">
+          </div>
+          <div>
+            <label for="type-filter" class="visually-hidden" data-i18n="academics.filter_type"></label>
+            <select id="type-filter" class="select"></select>
+          </div>
+        </div>
+        <div class="toolbar">
+          <div class="chip-group" id="group-chips" role="group" data-i18n-aria="academics.filter_group"></div>
+          <p class="result-count" id="course-count" role="status" aria-live="polite"></p>
+        </div>
+
+        <div class="course-list" id="course-list"></div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="majors-title">
+      <div class="container">
+        <h2 id="majors-title" data-i18n="academics.majors_title"></h2>
+        <div class="grid grid-4" id="majors"></div>
+      </div>
+    </section>
+
+    <section class="section section--muted" aria-labelledby="careers-title">
+      <div class="container grid grid-2">
+        <article class="card">
+          <h2 id="careers-title" style="font-size:1.4rem" data-i18n="academics.careers"></h2>
+          <ul class="career-grid" id="careers"></ul>
+          <h3 style="margin-top:1.5rem" data-i18n="academics.industries"></h3>
+          <ul class="check-list" id="industries"></ul>
+        </article>
+        <article class="card">
+          <h2 style="font-size:1.4rem" data-i18n="academics.eligibility"></h2>
+          <dl id="eligibility" class="muted"></dl>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"></footer>
+  <script src="assets/js/data.js" defer></script>
+  <script src="assets/js/app.js" defer></script>
+</body>
+</html>

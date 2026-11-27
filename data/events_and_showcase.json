@@ -1,0 +1,185 @@
+{
+  "official_events_and_notices": [
+    {
+      "date": "2026-11-19",
+      "category": "Academic Defense",
+      "title_en": "Pending Final Defense (Fall-2026) — MCT499",
+      "title_bn": "পেন্ডিং ফাইনাল ডিফেন্স (ফল-২০২৬) — MCT499",
+      "location": "MCT Department, Knowledge Tower, DSC"
+    },
+    {
+      "date": "2026-11-10",
+      "category": "Capstone Phase-1",
+      "title_en": "Final Project Phase-1 Presentation & Evaluation (Fall-2026)",
+      "title_bn": "ফাইনাল প্রজেক্ট ফেজ-১ প্রেজেন্টেশন ও মূল্যায়ন (ফল-২০২৬)",
+      "location": "Knowledge Tower, DIU"
+    },
+    {
+      "date": "2026-10-24",
+      "category": "Defense & Exam",
+      "title_en": "Pre-Defense & Final Defense (Phase-2 | Fall-2026) & Mid-Term Schedule",
+      "title_bn": "প্রি-ডিফেন্স ও ফাইনাল ডিফেন্স (ফেজ-২ | ফল-২০২৬)",
+      "location": "MCT Labs, Knowledge Tower"
+    },
+    {
+      "date": "2024-05-25",
+      "category": "Hackathon",
+      "title_en": "First Multimedia AI Hackathon in Bangladesh hosted at DIU",
+      "title_bn": "বাংলাদেশে প্রথম মাল্টিমিডিয়া এআই হ্যাকাথন",
+      "location": "Daffodil Smart City (DSC)"
+    },
+    {
+      "date": "2022-06-19",
+      "category": "Industry Seminar",
+      "title_en": "Seminar on Career Awareness in CGI",
+      "title_bn": "সিজিআই (CGI) ক্যারিয়ার সচেতনতা বিষয়ক সেমিনার",
+      "speakers": [
+        "Prof. Dr. Shaikh Muhammad Allayear",
+        "Mr. Arif Ahmed"
+      ]
+    },
+    {
+      "date": "2022-03-31",
+      "category": "Industry Seminar",
+      "title_en": "Seminar on Industry-Based Project Pipeline Implementation",
+      "title_bn": "ইন্ডাস্ট্রি-ভিত্তিক প্রজেক্ট পাইপলাইন বাস্তবায়ন সেমিনার",
+      "chief_guest": "Prof. Dr. S.M. Mahbub Ul Haque Majumder"
+    },
+    {
+      "date": "2022-02-21",
+      "category": "Exhibition",
+      "title_en": "Exhibition of Bengali Alphabets (Student Bangla Typography Showcase)",
+      "title_bn": "বাংলা বর্ণমালার প্রদর্শনী",
+      "summary_bn": "আন্তর্জাতিক মাতৃভাষা দিবস উপলক্ষে Department of Multimedia & Creative Technology, DIU এর ছাত্রছাত্রীদের দ্বারা উদ্ভাবিত বাংলা ফন্টের প্রদর্শনী।"
+    }
+  ],
+  "student_creative_showcase_categories": [
+    {
+      "track_en": "3D Modeling, Sculpting & Texturing",
+      "track_bn": "থ্রিডি মডেলিং, স্কাল্পটিং ও টেক্সচারিং",
+      "related_courses": [
+        "MCT221",
+        "MCT333",
+        "MCT336"
+      ],
+      "tools": [
+        "Autodesk Maya",
+        "ZBrush",
+        "Substance Painter",
+        "Arnold"
+      ],
+      "sample_showcase_items": [
+        {
+          "title_en": "Hard-Surface & Stylized 3D Character Asset",
+          "title_bn": "হার্ড-সারফেস ও স্টাইলাইজড থ্রিডি ক্যারেক্টার অ্যাসেট",
+          "course_code": "MCT221 / MCT336",
+          "description_en": "Clean quad topology model with baked PBR textures, normal maps, and Arnold studio lighting.",
+          "description_bn": "ক্লিন কোয়াড টপোলজি মডেল, বেকড পিবিআর টেক্সচার এবং আর্নল্ড স্টুডিও লাইটিং।"
+        },
+        {
+          "title_en": "Photorealistic Architectural Interior Walkthrough",
+          "title_bn": "ফটোরিয়ালিস্টিক আর্কিটেকচারাল ইন্টেরিয়র ওয়াকথ্রু",
+          "course_code": "MCT450 / MCT433",
+          "description_en": "60-second HD interior & exterior daylight/nighttime render built with 3ds Max and V-Ray.",
+          "description_bn": "থ্রিডিএস ম্যাক্স ও ভি-রে ব্যবহার করে তৈরি ৬০ সেকেন্ডের এইচডি আর্কিটেকচারাল ওয়াকথ্রু।"
+        }
+      ]
+    },
+    {
+      "track_en": "2D/3D Animation, VFX & Simulation",
+      "track_bn": "টুডি/থ্রিডি অ্যানিমেশন, ভিএফএক্স ও সিমুলেশন",
+      "related_courses": [
+        "MCT211",
+        "MCT213",
+        "MCT331",
+        "MCT451",
+        "CSE414"
+      ],
+      "tools": [
+        "Adobe Animate",
+        "After Effects",
+        "Maya HumanIK",
+        "RealFlow"
+      ],
+      "sample_showcase_items": [
+        {
+          "title_en": "Live-Action VFX Compositing & Camera Tracking Shot",
+          "title_bn": "লাইভ-অ্যাকশন ভিএফএক্স কম্পোজিটিং ও ক্যামেরা ট্র্যাকিং",
+          "course_code": "MCT331 / MCT411",
+          "description_en": "3D camera tracked footage integrated with matte painting, Trapcode particles, and color grading.",
+          "description_bn": "থ্রিডি ক্যামেরা ট্র্যাকড ফুটেজের সাথে ম্যাট পেইন্টিং ও পার্টিকেল ইফেক্ট কম্পোজিটিং।"
+        },
+        {
+          "title_en": "Biped Walk Cycle & Motion Capture Retargeting",
+          "title_bn": "বাইপেড ওয়াক সাইকেল ও মোশন ক্যাপচার রিটার্গেটিং",
+          "course_code": "MCT451 / MCT335",
+          "description_en": "Rigged character animation demonstrating weight, balance, and FK/IK control blending.",
+          "description_bn": "রিগড ক্যারেক্টার অ্যানিমেশন যেখানে ওজন, ভারসাম্য এবং এফকে/আইকে ব্লেন্ডিং দেখানো হয়েছে।"
+        }
+      ]
+    },
+    {
+      "track_en": "Bangla Typography, Graphic Novel & Brand Design",
+      "track_bn": "বাংলা টাইপোগ্রাফি, গ্রাফিক নভেল ও ব্র্যান্ড ডিজাইন",
+      "related_courses": [
+        "MCT133",
+        "MCT413",
+        "MCT332",
+        "MCT224"
+      ],
+      "tools": [
+        "Adobe Illustrator",
+        "Photoshop",
+        "FontLab Studio"
+      ],
+      "sample_showcase_items": [
+        {
+          "title_en": "Original Unicode Bangla Display Typeface",
+          "title_bn": "মৌলিক ইউনিকোড বাংলা ডিসপ্লে টাইপফেস",
+          "course_code": "MCT413",
+          "description_en": "Custom-designed Bengali alphabet system crafted from anatomical stroke studies and published as a Unicode font.",
+          "description_bn": "অক্ষরের অ্যানাটমি বিশ্লেষণ করে তৈরি মৌলিক ইউনিকোড বাংলা ফন্ট।"
+        },
+        {
+          "title_en": "Sequential Sci-Fi Graphic Novel Pages",
+          "title_bn": "সিকোয়েন্সিয়াল সায়েন্স-ফিকশন গ্রাফিক নভেল",
+          "course_code": "MCT332",
+          "description_en": "Multi-panel visual storytelling combining ink-sketch linework, watercolor wash, and dynamic camera angles.",
+          "description_bn": "ইঙ্ক-স্কেচ ও ওয়াটারকালার ওয়াশ স্টাইলে তৈরি সিকোয়েন্সিয়াল কমিক প্যানেল।"
+        }
+      ]
+    },
+    {
+      "track_en": "Game Development, AR/VR & UI/UX Design",
+      "track_bn": "গেম ডেভেলপমেন্ট, এআর/ভিআর ও ইউআই/ইউএক্স ডিজাইন",
+      "related_courses": [
+        "MCT421",
+        "MCT424",
+        "CIS332",
+        "CSE417"
+      ],
+      "tools": [
+        "Unity 3D",
+        "C#",
+        "Vuforia/ARCore",
+        "Figma"
+      ],
+      "sample_showcase_items": [
+        {
+          "title_en": "Interactive Mobile AR Cultural Heritage Experience",
+          "title_bn": "ইন্টারেক্টিভ মোবাইল এআর কালচারাল হেরিটেজ অ্যাপ",
+          "course_code": "MCT424",
+          "description_en": "Unity & Vuforia powered augmented reality app with 3D spatial menus and multi-image tracking.",
+          "description_bn": "ইউনিটি ও ভুফোরিয়া দিয়ে তৈরি থ্রিডি স্পেশিয়াল মেনুসহ অগমেন্টেড রিয়েলিটি অ্যাপ।"
+        },
+        {
+          "title_en": "Human-Centered Smart Travel & Campus UI/UX Prototype",
+          "title_bn": "হিউম্যান-সেন্টার্ড স্মার্ট ট্রাভেল ও ক্যাম্পাস ইউআই/ইউএক্স প্রোটোটাইপ",
+          "course_code": "CIS332 / CSE417",
+          "description_en": "End-to-end UX case study featuring empathy maps, user journeys, dark/light themes, and interactive prototypes.",
+          "description_bn": "এম্প্যাথি ম্যাপ, ইউজার জার্নি এবং ডার্ক/লাইট থিমসহ সম্পূর্ণ ইউআই/ইউএক্স কেস স্টাডি।"
+        }
+      ]
+    }
+  ]
+}

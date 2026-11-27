@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Blog &amp; Articles · MCT · DIU</title>
+  <link rel="icon" type="image/png" href="logo/favicon.png">
+  <link rel="apple-touch-icon" href="logo/favicon.png">
+  <meta name="description" content="Creative-technology articles on 3D visualization, Bangla typography, animation, VFX, and game pipelines from DIU MCT.">
+  <script>(function(){try{var t=localStorage.getItem('mct-theme');if(!t)t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.dataset.theme=t;var l=localStorage.getItem('mct-lang');if(l==='bn')document.documentElement.lang='bn';}catch(e){}})();</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Bangla:wght@400;500;600;700&family=Raleway:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="blog">
+  <a class="skip-link" href="#main" data-i18n="controls.skip">Skip to main content</a>
+  <header class="site-header"></header>
+  <noscript><p class="noscript">This site needs JavaScript enabled to load articles.</p></noscript>
+
+  <main id="main" tabindex="-1">
+    <section class="hero hero--page" aria-labelledby="page-title">
+      <div class="container">
+        <span class="eyebrow">Creative Tech</span>
+        <h1 id="page-title" data-page-title data-i18n="blog.title">Blog &amp; Creative-Tech Articles</h1>
+        <p class="lead" data-i18n="blog.lead"></p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="blog-list-h">
+      <div class="container">
+        <h2 id="blog-list-h" class="visually-hidden" data-i18n="blog.title"></h2>
+        <div class="toolbar">
+          <div class="chip-group" id="blog-chips" role="group"></div>
+          <p class="result-count" id="blog-count" role="status" aria-live="polite"></p>
+        </div>
+        <ul class="grid grid-2" id="blog-grid" style="list-style:none;padding:0;margin:0"></ul>
+      </div>
+    </section>
+
+    <section class="section section--muted" aria-labelledby="blog-voices-h">
+      <div class="container">
+        <div class="section-head"><h2 id="blog-voices-h" data-i18n="home.testimonials"></h2></div>
+        <div class="grid grid-3" id="blog-testimonials"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"></footer>
+  <script src="assets/js/data.js" defer></script>
+  <script src="assets/js/app.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,35 @@
+{
+  "tuition_fees_local_bdt": {
+    "currency": "BDT",
+    "credit_requirement": 147,
+    "admission_fees": 64850,
+    "per_semester_average": 66000,
+    "total_tuition_fees": 552300,
+    "total_program_cost": 795500,
+    "student_perks": "Free Laptop for all undergraduate students (subject to university policy)"
+  },
+  "tuition_fees_international_usd": {
+    "currency": "USD",
+    "credit_requirement": 147,
+    "admission_fees": 1897,
+    "per_semester_average": 632,
+    "total_tuition_fees": 5589,
+    "total_program_cost": 7586
+  },
+  "waiver_and_scholarship_summary": {
+    "overview": "Over 60% of DIU students qualify for a scholarship or waiver—up to 100%.",
+    "categories": [
+      "Result-Based Waiver (SSC & HSC / Undergraduate)",
+      "Waiver on SGPA (Immediate last semester result)",
+      "Waiver for Diploma Holders",
+      "Daffodil Group Quotas (DIC, DPI/BSDI, DTI)",
+      "Need-Based, Player, Female, Sibling/Spouse & Specially-Able Quotas",
+      "Government-Approved Quotas (Poor & Meritorious 100%, Freedom Fighter, July-August 2024 Injured Students)"
+    ],
+    "retention_rules": [
+      "Minimum 12 credits (Trimester) or 18 credits (Bi-semester) per semester required.",
+      "Minimum GPA 3.00 in English I and II separately required to retain waiver.",
+      "Waiver applies only to tuition fees (excludes Admission, Semester, Library, Lab, Retake, and Project/Internship fees)."
+    ]
+  }
+}

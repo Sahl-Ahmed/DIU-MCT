@@ -1,0 +1,118 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Home · Multimedia and Creative Technology (MCT) · DIU</title>
+  <link rel="icon" type="image/png" href="logo/favicon.png">
+  <link rel="apple-touch-icon" href="logo/favicon.png">
+  <meta name="description" content="Department of Multimedia and Creative Technology (MCT), Daffodil International University — B.Sc. in MCT: 4 years, 12 semesters, 147 credits, 4 major specializations.">
+  <script>(function(){try{var t=localStorage.getItem('mct-theme');if(!t)t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.dataset.theme=t;var l=localStorage.getItem('mct-lang');if(l==='bn')document.documentElement.lang='bn';}catch(e){}})();</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Bangla:wght@400;500;600;700&family=Raleway:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="home">
+  <a class="skip-link" href="#main" data-i18n="controls.skip">Skip to main content</a>
+  <header class="site-header"></header>
+  <noscript><p class="noscript">This site needs JavaScript enabled to load its course, faculty and showcase data.</p></noscript>
+
+  <main id="main" tabindex="-1">
+    <section class="hero hero--home" id="hero-banner" aria-labelledby="hero-title">
+      <div class="hero-media" aria-hidden="true">
+        <img id="hero-slide-img" src="assets/images/hero-campus.png" alt="" fetchpriority="high">
+      </div>
+      <div class="container hero-content">
+        <span class="eyebrow" id="hero-eyebrow" data-i18n="home.eyebrow"></span>
+        <h1 id="hero-title" data-page-title>B.Sc. in Multimedia &amp; Creative Technology</h1>
+        <p class="lead" id="hero-lead" data-i18n="home.tagline"></p>
+        <div class="hero-actions" id="hero-actions">
+          <a class="btn btn--blue" href="academics.html" data-i18n="home.cta_curriculum"></a>
+          <a class="btn btn--light-outline" href="showcase.html" data-i18n="home.cta_showcase"></a>
+        </div>
+        <ul class="stats" id="stats" aria-label="Program at a glance"></ul>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="works-h">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="works-h" data-i18n="home.featured_works"></h2>
+          <a class="btn btn--ghost btn--sm" href="showcase.html"><span data-i18n="common.view_all"></span> <span class="arrow" aria-hidden="true">→</span></a>
+        </div>
+        <ul class="grid grid-4" id="home-showcase" style="list-style:none;padding:0;margin:0"></ul>
+      </div>
+    </section>
+
+    <section class="section section--muted" aria-labelledby="majors-h">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="majors-h" data-i18n="home.majors"></h2>
+          <a class="btn btn--ghost btn--sm" href="academics.html#majors-title"><span data-i18n="common.explore"></span> <span class="arrow" aria-hidden="true">→</span></a>
+        </div>
+        <div class="grid grid-4" id="home-majors"></div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="faculty-h">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="faculty-h" data-i18n="home.meet_faculty"></h2>
+          <div class="carousel-controls">
+            <button type="button" class="icon-btn" id="fac-prev" data-i18n-aria="home.prev_faculty"></button>
+            <button type="button" class="icon-btn" id="fac-next" data-i18n-aria="home.next_faculty"></button>
+            <a class="btn btn--ghost btn--sm" href="faculty-labs.html"><span data-i18n="common.view_all"></span> <span class="arrow" aria-hidden="true">→</span></a>
+          </div>
+        </div>
+        <div class="faculty-carousel" id="home-faculty-carousel" aria-roledescription="carousel">
+          <div class="faculty-viewport">
+            <ul class="faculty-track" id="home-faculty-track"></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--muted" aria-labelledby="labs-h">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="labs-h" data-i18n="home.featured_labs"></h2>
+          <a class="btn btn--ghost btn--sm" href="faculty-labs.html#labs-title"><span data-i18n="common.view_all"></span> <span class="arrow" aria-hidden="true">→</span></a>
+        </div>
+        <ul class="grid grid-3" id="home-labs" style="list-style:none;padding:0;margin:0"></ul>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="notices-h">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="notices-h" data-i18n="home.latest_notices"></h2>
+          <a class="btn btn--ghost btn--sm" href="events-news.html"><span data-i18n="common.view_all"></span> <span class="arrow" aria-hidden="true">→</span></a>
+        </div>
+        <ul class="notice-list" id="home-notices"></ul>
+      </div>
+    </section>
+
+    <section class="section section--muted" aria-labelledby="voices-h">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="voices-h" data-i18n="home.testimonials"></h2>
+          <a class="btn btn--ghost btn--sm" href="about.html"><span data-i18n="nav.about"></span> <span class="arrow" aria-hidden="true">→</span></a>
+        </div>
+        <div class="grid grid-3" id="home-testimonials"></div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="quick-h">
+      <div class="container">
+        <div class="section-head"><h2 id="quick-h" data-i18n="home.quick_links_title"></h2></div>
+        <ul class="grid grid-4" id="home-quick" style="list-style:none;padding:0;margin:0"></ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"></footer>
+  <script src="assets/js/data.js" defer></script>
+  <script src="assets/js/app.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About Us · MCT · DIU</title>
+  <link rel="icon" type="image/png" href="logo/favicon.png">
+  <link rel="apple-touch-icon" href="logo/favicon.png">
+  <meta name="description" content="History, vision, mission, 4 major specializations, and career paths of the Department of Multimedia and Creative Technology at DIU.">
+  <script>(function(){try{var t=localStorage.getItem('mct-theme');if(!t)t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.dataset.theme=t;var l=localStorage.getItem('mct-lang');if(l==='bn')document.documentElement.lang='bn';}catch(e){}})();</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Bangla:wght@400;500;600;700&family=Raleway:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="about">
+  <a class="skip-link" href="#main" data-i18n="controls.skip">Skip to main content</a>
+  <header class="site-header"></header>
+  <noscript><p class="noscript">This site needs JavaScript enabled to load department information.</p></noscript>
+
+  <main id="main" tabindex="-1">
+    <section class="hero hero--page" aria-labelledby="page-title">
+      <div class="container">
+        <span class="eyebrow">FSIT · DIU</span>
+        <h1 id="page-title" data-page-title data-i18n="about.title">About the Department</h1>
+        <p class="lead" data-i18n="about.lead"></p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="history-title">
+      <div class="container">
+        <article class="card">
+          <h2 id="history-title"></h2>
+          <p class="lead" id="history-body" style="max-width:none;margin-bottom:0"></p>
+        </article>
+        <div class="grid grid-2" style="margin-top:1.35rem">
+          <article class="card">
+            <h3 data-i18n="about.vision"></h3>
+            <p id="vision-body" class="muted" style="margin:0"></p>
+          </article>
+          <article class="card">
+            <h3 data-i18n="about.mission"></h3>
+            <p id="mission-body" class="muted" style="margin:0"></p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--muted" aria-labelledby="about-majors-title">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="about-majors-title" data-i18n="academics.majors_title"></h2>
+          <a class="btn btn--ghost btn--sm" href="academics.html"><span data-i18n="nav.academics"></span> <span class="arrow" aria-hidden="true">→</span></a>
+        </div>
+        <div class="grid grid-4" id="about-majors"></div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="about-careers-title">
+      <div class="container grid grid-2">
+        <article class="card">
+          <h2 id="about-careers-title" style="font-size:1.4rem" data-i18n="academics.careers"></h2>
+          <ul class="career-grid" id="about-careers"></ul>
+        </article>
+        <article class="card">
+          <h2 style="font-size:1.4rem" data-i18n="academics.industries"></h2>
+          <ul class="check-list" id="about-industries"></ul>
+          <h3 style="margin-top:1.5rem" data-i18n="academics.eligibility"></h3>
+          <dl id="about-eligibility" class="muted" style="margin:0"></dl>
+        </article>
+      </div>
+    </section>
+
+    <section class="section section--muted" aria-labelledby="about-voices-title">
+      <div class="container">
+        <div class="section-head"><h2 id="about-voices-title" data-i18n="home.testimonials"></h2></div>
+        <div class="grid grid-3" id="about-testimonials"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"></footer>
+  <script src="assets/js/data.js" defer></script>
+  <script src="assets/js/app.js" defer></script>
+</body>
+</html>

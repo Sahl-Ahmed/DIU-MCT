@@ -1,0 +1,20 @@
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.lnk
+
+# Editor & IDE directories
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs & temp artifacts
+*.log
+*.tmp
+tmp/
+dist/
+
+# Node dependencies (if any local server tools are installed)
+node_modules/

@@ -1,0 +1,54 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>News &amp; Events · MCT · DIU</title>
+  <link rel="icon" type="image/png" href="logo/favicon.png">
+  <link rel="apple-touch-icon" href="logo/favicon.png">
+  <meta name="description" content="Fall-2026 defense and exam notices, seminars, hackathons and exhibitions from DIU MCT.">
+  <script>(function(){try{var t=localStorage.getItem('mct-theme');if(!t)t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.dataset.theme=t;var l=localStorage.getItem('mct-lang');if(l==='bn')document.documentElement.lang='bn';}catch(e){}})();</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Bangla:wght@400;500;600;700&family=Raleway:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="events-news">
+  <a class="skip-link" href="#main" data-i18n="controls.skip">Skip to main content</a>
+  <header class="site-header"></header>
+  <noscript><p class="noscript">This site needs JavaScript enabled to load event data.</p></noscript>
+
+  <main id="main" tabindex="-1">
+    <section class="hero hero--page" aria-labelledby="page-title">
+      <div class="container">
+        <span class="eyebrow">Fall-2026</span>
+        <h1 id="page-title" data-page-title data-i18n="events.title">News &amp; Events</h1>
+        <p class="lead" data-i18n="events.lead"></p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="events-filter-h">
+      <div class="container">
+        <h2 id="events-filter-h" class="visually-hidden" data-i18n="events.title"></h2>
+        <div class="toolbar">
+          <div class="chip-group" id="event-chips" role="group"></div>
+          <p class="result-count" id="event-count" role="status" aria-live="polite"></p>
+        </div>
+
+        <div id="notices-section">
+          <h2 id="notices-title" data-i18n="events.notices"></h2>
+          <ul class="notice-list" id="notices" style="margin-bottom:2.25rem"></ul>
+        </div>
+        <div id="events-section">
+          <h2 id="events-title" data-i18n="events.dept_events"></h2>
+          <ul class="notice-list" id="dept-events"></ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"></footer>
+  <script src="assets/js/data.js" defer></script>
+  <script src="assets/js/app.js" defer></script>
+</body>
+</html>

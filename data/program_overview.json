@@ -1,0 +1,44 @@
+{
+  "department_name_en": "Multimedia and Creative Technology (MCT)",
+  "department_name_bn": "মাল্টিমিডিয়া অ্যান্ড ক্রিয়েটিভ টেকনোলজি (এমসিটি)",
+  "university_en": "Daffodil International University (DIU)",
+  "university_bn": "ড্যাফোডিল ইন্টারন্যাশনাল ইউনিভার্সিটি (ডিআইইউ)",
+  "program_title_en": "B.Sc. in Multimedia and Creative Technology (MCT)",
+  "program_title_bn": "বি.এসসি. ইন মাল্টিমিডিয়া অ্যান্ড ক্রিয়েটিভ টেকনোলজি (এমসিটি)",
+  "duration": "4 Years",
+  "total_semesters": 12,
+  "credit_requirement": 147,
+  "majors_count": 4,
+  "eligibility": {
+    "ssc_hsc": "Minimum GPA 2.5 in both SSC and HSC (12th class passed / equivalent) from any background, with minimum 'C' grade in English.",
+    "diploma_holder": "Minimum GPA 2.5 in SSC and 4-year Diploma from any background."
+  },
+  "career_paths": [
+    "Animators",
+    "Animation Director",
+    "VFX Supervisor",
+    "Film Director",
+    "Video Editor",
+    "Game Designer & Developer",
+    "AR/VR Developer",
+    "Interactive Media Specialist",
+    "Graphic Designer",
+    "Motion Graphics Artist",
+    "UX/UI Designer",
+    "Multimedia Designer",
+    "Multimedia Trainer",
+    "Content Creator",
+    "Creative Entrepreneur"
+  ],
+  "target_industries": [
+    "Film & TV Industry",
+    "Game Design & Development",
+    "Animation & VFX",
+    "Digital Media and Training",
+    "Interactive Media",
+    "UI/UX and Web Design",
+    "Design & Communication",
+    "Digital Marketing & Advertising Agencies",
+    "E-Learning Companies"
+  ]
+}

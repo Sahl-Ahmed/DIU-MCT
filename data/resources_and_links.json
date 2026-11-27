@@ -1,0 +1,54 @@
+{
+  "academic_and_student_portals": [
+    {
+      "label_en": "Student Portal",
+      "label_bn": "স্টুডেন্ট পোর্টাল",
+      "url": "https://studentportal.diu.edu.bd/"
+    },
+    {
+      "label_en": "DIU e-Learn (BLC)",
+      "label_bn": "ই-লার্ন (BLC)",
+      "url": "https://elearn.daffodilvarsity.edu.bd/"
+    },
+    {
+      "label_en": "DIU Library",
+      "label_bn": "ডিআইইউ লাইব্রেরি",
+      "url": "https://library.daffodilvarsity.edu.bd/"
+    },
+    {
+      "label_en": "Tuition Fee Calculator",
+      "label_bn": "টিউশন ফি ক্যালকুলেটর",
+      "url": "https://daffodilvarsity.edu.bd/tuition-fee-calculator"
+    },
+    {
+      "label_en": "Waiver & Scholarship Details",
+      "label_bn": "ওয়েভার ও স্কলারশিপ",
+      "url": "https://daffodilvarsity.edu.bd/scholarship"
+    },
+    {
+      "label_en": "Skill.jobs Internship Portal",
+      "label_bn": "ইন্টার্নশিপ পোর্টাল",
+      "url": "https://skill.jobs/"
+    }
+  ],
+  "software_and_tools_used_in_curriculum": [
+    "Adobe Photoshop",
+    "Adobe Illustrator",
+    "Adobe After Effects",
+    "Adobe Animate",
+    "Autodesk Maya",
+    "Autodesk 3ds Max",
+    "Pixologic ZBrush",
+    "Substance Painter",
+    "Arnold Renderer",
+    "V-Ray",
+    "Redshift",
+    "RealFlow",
+    "VUE",
+    "AutoCAD",
+    "Unity 3D (C#)",
+    "Vuforia / ARCore / ARKit",
+    "FontLab Studio",
+    "Figma"
+  ]
+}

@@ -1,0 +1,77 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Resources &amp; Tuition Fees · MCT · DIU</title>
+  <link rel="icon" type="image/png" href="logo/favicon.png">
+  <link rel="apple-touch-icon" href="logo/favicon.png">
+  <meta name="description" content="DIU MCT tuition fees (BDT & USD), waiver and scholarship rules, software toolkit and student portal links.">
+  <script>(function(){try{var t=localStorage.getItem('mct-theme');if(!t)t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.dataset.theme=t;var l=localStorage.getItem('mct-lang');if(l==='bn')document.documentElement.lang='bn';}catch(e){}})();</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Bangla:wght@400;500;600;700&family=Raleway:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="resources">
+  <a class="skip-link" href="#main" data-i18n="controls.skip">Skip to main content</a>
+  <header class="site-header"></header>
+  <noscript><p class="noscript">This site needs JavaScript enabled to load fee data.</p></noscript>
+
+  <main id="main" tabindex="-1">
+    <section class="hero hero--page" aria-labelledby="page-title">
+      <div class="container">
+        <span class="eyebrow">BDT · USD</span>
+        <h1 id="page-title" data-page-title data-i18n="resources.title">Resources &amp; Tuition Fees</h1>
+        <p class="lead" data-i18n="resources.lead"></p>
+      </div>
+    </section>
+
+    <section class="section" id="fees" aria-labelledby="fees-title">
+      <div class="container">
+        <h2 id="fees-title" data-i18n="resources.fees"></h2>
+        <div class="grid grid-2">
+          <div class="card" id="fee-local"></div>
+          <div class="card" id="fee-intl"></div>
+        </div>
+        <p class="muted" style="margin-top:1rem;font-size:.9rem" data-i18n="resources.fee_note"></p>
+      </div>
+    </section>
+
+    <section class="section section--muted" aria-labelledby="waiver-title">
+      <div class="container">
+        <h2 id="waiver-title" data-i18n="resources.waivers"></h2>
+        <p class="lead" id="waiver-overview"></p>
+        <div class="grid grid-2">
+          <article class="card">
+            <h3 data-i18n="resources.categories"></h3>
+            <ul class="check-list" id="waiver-cats"></ul>
+          </article>
+          <article class="card">
+            <h3 data-i18n="resources.retention"></h3>
+            <ul class="check-list rule-list" id="waiver-rules"></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="toolkit-title">
+      <div class="container">
+        <h2 id="toolkit-title" data-i18n="resources.toolkit"></h2>
+        <ul class="tag-list" id="toolkit" style="gap:.5rem"></ul>
+      </div>
+    </section>
+
+    <section class="section section--muted" aria-labelledby="links-title">
+      <div class="container">
+        <h2 id="links-title" data-i18n="resources.links"></h2>
+        <ul class="grid grid-3" id="links" style="list-style:none;padding:0;margin:0"></ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"></footer>
+  <script src="assets/js/data.js" defer></script>
+  <script src="assets/js/app.js" defer></script>
+</body>
+</html>

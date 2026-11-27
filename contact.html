@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact Us · MCT · DIU</title>
+  <link rel="icon" type="image/png" href="logo/favicon.png">
+  <link rel="apple-touch-icon" href="logo/favicon.png">
+  <meta name="description" content="Contact the Department of Multimedia and Creative Technology and Office of the Dean (FSIT) at Daffodil Smart City.">
+  <script>(function(){try{var t=localStorage.getItem('mct-theme');if(!t)t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.dataset.theme=t;var l=localStorage.getItem('mct-lang');if(l==='bn')document.documentElement.lang='bn';}catch(e){}})();</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Bangla:wght@400;500;600;700&family=Raleway:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="contact">
+  <a class="skip-link" href="#main" data-i18n="controls.skip">Skip to main content</a>
+  <header class="site-header"></header>
+  <noscript><p class="noscript">This site needs JavaScript enabled to load contact details.</p></noscript>
+
+  <main id="main" tabindex="-1">
+    <section class="hero hero--page" aria-labelledby="page-title">
+      <div class="container">
+        <span class="eyebrow">Knowledge Tower · DSC</span>
+        <h1 id="page-title" data-page-title data-i18n="contact.title">Contact Us</h1>
+        <p class="lead" data-i18n="contact.lead"></p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="offices-h">
+      <div class="container">
+        <h2 id="offices-h" class="visually-hidden" data-i18n="contact.title"></h2>
+        <div class="grid grid-2">
+          <article class="card">
+            <h2 style="font-size:1.35rem" data-i18n="contact.dept_office"></h2>
+            <ul class="contact-list" id="dept-office-list"></ul>
+          </article>
+          <article class="card">
+            <h2 style="font-size:1.35rem" data-i18n="contact.dean_office"></h2>
+            <ul class="contact-list" id="dean-office-list"></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--muted" aria-labelledby="map-h">
+      <div class="container grid grid-2">
+        <article class="card">
+          <h2 id="map-h" style="font-size:1.35rem" data-i18n="contact.map_title"></h2>
+          <p class="muted" id="campus-address"></p>
+          <div class="map-frame">
+            <iframe id="campus-map" title="Daffodil International University, Daffodil Smart City Map" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
+          <p style="margin-top:.85rem;margin-bottom:0">
+            <a class="btn btn--ghost btn--sm" id="map-external" target="_blank" rel="noopener noreferrer">
+              <span data-i18n="contact.open_map"></span> <span class="arrow" aria-hidden="true">→</span>
+            </a>
+          </p>
+        </article>
+
+        <article class="card">
+          <h2 style="font-size:1.35rem" data-i18n="contact.form_title"></h2>
+          <form id="contact-form" class="contact-form" novalidate>
+            <div>
+              <label for="c-name" class="field-label" data-i18n="contact.name"></label>
+              <input id="c-name" name="name" class="input" type="text" required>
+            </div>
+            <div>
+              <label for="c-email" class="field-label" data-i18n="contact.email"></label>
+              <input id="c-email" name="email" class="input" type="email" required>
+            </div>
+            <div>
+              <label for="c-subject" class="field-label" data-i18n="contact.subject"></label>
+              <input id="c-subject" name="subject" class="input" type="text" required>
+            </div>
+            <div>
+              <label for="c-msg" class="field-label" data-i18n="contact.message"></label>
+              <textarea id="c-msg" name="message" class="input textarea" rows="4" required></textarea>
+            </div>
+            <div class="form-actions">
+              <button type="submit" class="btn btn--blue" data-i18n="contact.send"></button>
+            </div>
+            <p id="contact-feedback" class="form-feedback" role="status" aria-live="polite" hidden></p>
+          </form>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"></footer>
+  <script src="assets/js/data.js" defer></script>
+  <script src="assets/js/app.js" defer></script>
+</body>
+</html>
