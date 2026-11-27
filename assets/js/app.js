@@ -1277,8 +1277,4 @@
   if (state.page === 'academics' && location.hash.startsWith('#course-')) {
     requestAnimationFrame(() => gotoCourse(location.hash.slice(8)));
   }
-
-  window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', (e) => {
-    if (!store.get(LS_THEME)) { document.documentElement.dataset.theme = e.matches ? 'dark' : 'light'; updateControlLabels(); }
-  });
 })();

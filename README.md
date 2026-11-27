@@ -42,7 +42,7 @@ Built as a fast, zero-framework, bilingual (**English / বাংলা**), Dark
 ## Features
 
 - **Bilingual (EN / বাংলা):** Persistent toggle (`localStorage` key `mct-lang`) switching navigation, headings, UI controls, `_en`/`_bn` fields, and localized Bengali numerals/dates.
-- **Dark & Light Mode:** Persistent toggle (`localStorage` key `mct-theme`) with OS `prefers-color-scheme` fallback and accessible contrast tokens.
+- **Dark & Light Mode:** Defaults to Light mode; persistent toggle (`localStorage` key `mct-theme`) with accessible contrast tokens.
 - **Responsive & Accessible:** Desktop dropdown bar with mobile accordion drawer, semantic HTML5 landmarks, skip link, `aria-pressed` filter controls, keyboard Esc/arrow Lightbox navigation, and `:focus-visible` indicators.
 
 ## Local Development & Rebuilding Data
